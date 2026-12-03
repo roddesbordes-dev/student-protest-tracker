@@ -478,7 +478,7 @@ month,country,share,reports
 2026-09-01,Azerbaijan,0.0,0
 2026-10-01,Azerbaijan,0.888,19
 2026-11-01,Azerbaijan,0.161,3
-2026-12-01,Azerbaijan,0.0,0
+2026-12-01,Azerbaijan,0.36,1
 2017-01-01,Albania,0.254,6
 2017-02-01,Albania,0.963,30
 2017-03-01,Albania,0.783,24
@@ -597,8 +597,8 @@ month,country,share,reports
 2026-08-01,Albania,0.194,2
 2026-09-01,Albania,0.414,5
 2026-10-01,Albania,12.022,217
-2026-11-01,Albania,3.985,57
-2026-12-01,Albania,0.0,0
+2026-11-01,Albania,3.984,57
+2026-12-01,Albania,0.943,1
 2017-01-01,Argentina,0.119,6
 2017-02-01,Argentina,0.265,14
 2017-03-01,Argentina,0.239,14
@@ -718,7 +718,7 @@ month,country,share,reports
 2026-09-01,Argentina,0.125,5
 2026-10-01,Argentina,0.876,37
 2026-11-01,Argentina,0.166,7
-2026-12-01,Argentina,0.724,1
+2026-12-01,Argentina,0.365,1
 2017-01-01,Australia,0.094,14
 2017-02-01,Australia,0.119,21
 2017-03-01,Australia,0.183,32
@@ -1186,7 +1186,7 @@ month,country,share,reports
 2025-09-01,Bangladesh,1.391,44
 2025-10-01,Bangladesh,1.071,37
 2025-11-01,Bangladesh,1.514,57
-2025-12-01,Bangladesh,1.477,71
+2025-12-01,Bangladesh,1.476,71
 2026-01-01,Bangladesh,1.167,43
 2026-02-01,Bangladesh,1.555,52
 2026-03-01,Bangladesh,0.619,15
@@ -1198,7 +1198,7 @@ month,country,share,reports
 2026-09-01,Bangladesh,0.295,6
 2026-10-01,Bangladesh,0.417,8
 2026-11-01,Bangladesh,0.889,23
-2026-12-01,Bangladesh,0.0,0
+2026-12-01,Bangladesh,1.034,2
 2017-01-01,Bosnia and Herzegovina,0.0,0
 2017-02-01,Bosnia and Herzegovina,0.416,2
 2017-03-01,Bosnia and Herzegovina,0.0,0
@@ -1678,7 +1678,7 @@ month,country,share,reports
 2026-09-01,Brazil,0.074,4
 2026-10-01,Brazil,0.617,48
 2026-11-01,Brazil,0.331,18
-2026-12-01,Brazil,0.0,0
+2026-12-01,Brazil,0.233,1
 2017-01-01,Bulgaria,0.046,1
 2017-02-01,Bulgaria,0.0,0
 2017-03-01,Bulgaria,0.0,0
@@ -1906,7 +1906,7 @@ month,country,share,reports
 2025-09-01,Canada,0.103,10
 2025-10-01,Canada,0.153,16
 2025-11-01,Canada,0.109,11
-2025-12-01,Canada,0.148,12
+2025-12-01,Canada,0.147,12
 2026-01-01,Canada,0.029,3
 2026-02-01,Canada,0.214,20
 2026-03-01,Canada,0.479,47
@@ -1918,7 +1918,7 @@ month,country,share,reports
 2026-09-01,Canada,0.142,15
 2026-10-01,Canada,0.294,29
 2026-11-01,Canada,0.402,35
-2026-12-01,Canada,0.0,0
+2026-12-01,Canada,0.151,1
 2017-01-01,Sri Lanka,0.658,12
 2017-02-01,Sri Lanka,2.308,43
 2017-03-01,Sri Lanka,0.583,14
@@ -2158,7 +2158,7 @@ month,country,share,reports
 2026-09-01,China,0.17,22
 2026-10-01,China,0.124,12
 2026-11-01,China,0.043,7
-2026-12-01,China,0.0,0
+2026-12-01,China,0.233,3
 2017-01-01,Chile,0.186,6
 2017-02-01,Chile,0.368,9
 2017-03-01,Chile,0.518,19
@@ -2277,8 +2277,8 @@ month,country,share,reports
 2026-08-01,Chile,0.232,2
 2026-09-01,Chile,0.787,8
 2026-10-01,Chile,1.279,12
-2026-11-01,Chile,0.73,7
-2026-12-01,Chile,2.132,1
+2026-11-01,Chile,0.729,7
+2026-12-01,Chile,1.109,1
 2017-01-01,Colombia,0.141,7
 2017-02-01,Colombia,0.161,8
 2017-03-01,Colombia,0.219,12
@@ -3237,7 +3237,7 @@ month,country,share,reports
 2026-08-01,Czechia,0.275,2
 2026-09-01,Czechia,0.11,1
 2026-10-01,Czechia,0.748,8
-2026-11-01,Czechia,1.725,19
+2026-11-01,Czechia,1.724,19
 2026-12-01,Czechia,0.0,0
 2017-01-01,Finland,0.163,3
 2017-02-01,Finland,0.057,1
@@ -3478,7 +3478,7 @@ month,country,share,reports
 2026-09-01,France,1.475,123
 2026-10-01,France,7.159,768
 2026-11-01,France,2.156,182
-2026-12-01,France,0.326,1
+2026-12-01,France,0.503,3
 2017-01-01,Georgia,0.0,0
 2017-02-01,Georgia,0.6,3
 2017-03-01,Georgia,1.334,9
@@ -3958,7 +3958,7 @@ month,country,share,reports
 2026-09-01,Greece,0.703,30
 2026-10-01,Greece,1.678,86
 2026-11-01,Greece,1.164,50
-2026-12-01,Greece,0.0,0
+2026-12-01,Greece,0.639,2
 2017-01-01,Gaza,0.0,0
 2017-02-01,Gaza,0.0,0
 2017-03-01,Gaza,0.0,0
@@ -4678,7 +4678,7 @@ month,country,share,reports
 2026-09-01,Indonesia,0.31,11
 2026-10-01,Indonesia,1.847,62
 2026-11-01,Indonesia,0.609,21
-2026-12-01,Indonesia,0.0,0
+2026-12-01,Indonesia,0.756,2
 2017-01-01,India,1.059,321
 2017-02-01,India,1.46,398
 2017-03-01,India,0.948,295
@@ -4786,7 +4786,7 @@ month,country,share,reports
 2025-09-01,India,0.452,96
 2025-10-01,India,0.498,107
 2025-11-01,India,0.725,156
-2025-12-01,India,0.589,120
+2025-12-01,India,0.588,120
 2026-01-01,India,0.709,138
 2026-02-01,India,0.696,135
 2026-03-01,India,0.513,91
@@ -4798,7 +4798,7 @@ month,country,share,reports
 2026-09-01,India,1.777,376
 2026-10-01,India,2.761,633
 2026-11-01,India,0.661,134
-2026-12-01,India,0.673,5
+2026-12-01,India,1.342,19
 2017-01-01,Iran,0.146,19
 2017-02-01,Iran,0.173,24
 2017-03-01,Iran,0.103,10
@@ -4918,7 +4918,7 @@ month,country,share,reports
 2026-09-01,Iran,0.081,10
 2026-10-01,Iran,0.253,25
 2026-11-01,Iran,0.063,7
-2026-12-01,Iran,0.0,0
+2026-12-01,Iran,0.539,3
 2017-01-01,Israel,0.197,43
 2017-02-01,Israel,0.287,59
 2017-03-01,Israel,0.328,66
@@ -5026,7 +5026,7 @@ month,country,share,reports
 2025-09-01,Israel,0.385,127
 2025-10-01,Israel,0.515,186
 2025-11-01,Israel,0.317,61
-2025-12-01,Israel,0.313,55
+2025-12-01,Israel,0.312,55
 2026-01-01,Israel,0.418,66
 2026-02-01,Israel,0.548,93
 2026-03-01,Israel,0.184,52
@@ -5038,7 +5038,7 @@ month,country,share,reports
 2026-09-01,Israel,0.402,64
 2026-10-01,Israel,0.502,91
 2026-11-01,Israel,0.386,57
-2026-12-01,Israel,0.247,2
+2026-12-01,Israel,0.423,6
 2017-01-01,Italy,0.129,15
 2017-02-01,Italy,0.301,34
 2017-03-01,Italy,0.293,38
@@ -5157,8 +5157,8 @@ month,country,share,reports
 2026-08-01,Italy,0.12,8
 2026-09-01,Italy,0.356,27
 2026-10-01,Italy,2.693,234
-2026-11-01,Italy,1.408,121
-2026-12-01,Italy,2.215,8
+2026-11-01,Italy,1.407,121
+2026-12-01,Italy,1.62,11
 2017-01-01,Iraq,0.315,39
 2017-02-01,Iraq,0.415,45
 2017-03-01,Iraq,0.254,29
@@ -5278,7 +5278,7 @@ month,country,share,reports
 2026-09-01,Iraq,0.0,0
 2026-10-01,Iraq,0.279,4
 2026-11-01,Iraq,0.977,16
-2026-12-01,Iraq,3.697,2
+2026-12-01,Iraq,1.641,2
 2017-01-01,Japan,0.128,10
 2017-02-01,Japan,0.074,6
 2017-03-01,Japan,0.226,20
@@ -6117,7 +6117,7 @@ month,country,share,reports
 2026-08-01,Lebanon,0.049,1
 2026-09-01,Lebanon,0.0,0
 2026-10-01,Lebanon,0.15,2
-2026-11-01,Lebanon,0.141,2
+2026-11-01,Lebanon,0.14,2
 2026-12-01,Lebanon,0.0,0
 2017-01-01,Liberia,0.417,3
 2017-02-01,Liberia,0.579,4
@@ -6718,7 +6718,7 @@ month,country,share,reports
 2026-09-01,Mexico,0.864,59
 2026-10-01,Mexico,0.29,21
 2026-11-01,Mexico,0.194,13
-2026-12-01,Mexico,1.332,3
+2026-12-01,Mexico,1.096,5
 2017-01-01,Malaysia,0.026,1
 2017-02-01,Malaysia,0.087,5
 2017-03-01,Malaysia,0.016,1
@@ -6958,7 +6958,7 @@ month,country,share,reports
 2026-09-01,Nigeria,0.177,20
 2026-10-01,Nigeria,0.171,20
 2026-11-01,Nigeria,0.215,23
-2026-12-01,Nigeria,0.234,1
+2026-12-01,Nigeria,0.129,1
 2017-01-01,Netherlands,0.159,6
 2017-02-01,Netherlands,0.297,11
 2017-03-01,Netherlands,0.114,10
@@ -7077,7 +7077,7 @@ month,country,share,reports
 2026-08-01,Netherlands,0.139,2
 2026-09-01,Netherlands,0.112,2
 2026-10-01,Netherlands,0.11,2
-2026-11-01,Netherlands,0.595,11
+2026-11-01,Netherlands,0.594,11
 2026-12-01,Netherlands,0.0,0
 2017-01-01,Norway,0.159,4
 2017-02-01,Norway,0.21,5
@@ -7558,7 +7558,7 @@ month,country,share,reports
 2026-09-01,New Zealand,0.0,0
 2026-10-01,New Zealand,0.063,1
 2026-11-01,New Zealand,0.257,4
-2026-12-01,New Zealand,0.0,0
+2026-12-01,New Zealand,0.983,1
 2017-01-01,Peru,0.242,7
 2017-02-01,Peru,0.135,5
 2017-03-01,Peru,0.437,19
@@ -7797,8 +7797,8 @@ month,country,share,reports
 2026-08-01,Pakistan,0.369,24
 2026-09-01,Pakistan,0.104,6
 2026-10-01,Pakistan,0.086,5
-2026-11-01,Pakistan,0.221,12
-2026-12-01,Pakistan,0.0,0
+2026-11-01,Pakistan,0.277,15
+2026-12-01,Pakistan,0.69,3
 2017-01-01,Poland,0.989,47
 2017-02-01,Poland,0.273,12
 2017-03-01,Poland,0.863,50
@@ -7918,7 +7918,7 @@ month,country,share,reports
 2026-09-01,Poland,0.028,1
 2026-10-01,Poland,0.163,6
 2026-11-01,Poland,0.044,2
-2026-12-01,Poland,0.626,1
+2026-12-01,Poland,0.278,1
 2017-01-01,Panama,0.0,0
 2017-02-01,Panama,0.306,4
 2017-03-01,Panama,0.295,4
@@ -8398,7 +8398,7 @@ month,country,share,reports
 2026-09-01,Serbia,1.032,15
 2026-10-01,Serbia,5.008,72
 2026-11-01,Serbia,1.978,25
-2026-12-01,Serbia,0.0,0
+2026-12-01,Serbia,1.389,1
 2017-01-01,Romania,0.448,37
 2017-02-01,Romania,0.263,25
 2017-03-01,Romania,0.229,20
@@ -8638,7 +8638,7 @@ month,country,share,reports
 2026-09-01,Philippines,0.642,15
 2026-10-01,Philippines,0.237,7
 2026-11-01,Philippines,0.236,10
-2026-12-01,Philippines,0.0,0
+2026-12-01,Philippines,0.885,2
 2017-01-01,Russia,0.081,28
 2017-02-01,Russia,0.072,25
 2017-03-01,Russia,0.152,59
@@ -8758,7 +8758,7 @@ month,country,share,reports
 2026-09-01,Russia,0.076,18
 2026-10-01,Russia,0.172,45
 2026-11-01,Russia,0.044,11
-2026-12-01,Russia,0.206,2
+2026-12-01,Russia,0.199,4
 2017-01-01,South Africa,0.719,46
 2017-02-01,South Africa,0.664,52
 2017-03-01,South Africa,0.954,80
@@ -9106,7 +9106,7 @@ month,country,share,reports
 2025-09-01,Singapore,0.087,1
 2025-10-01,Singapore,0.0,0
 2025-11-01,Singapore,0.185,2
-2025-12-01,Singapore,0.954,9
+2025-12-01,Singapore,0.953,9
 2026-01-01,Singapore,0.246,2
 2026-02-01,Singapore,0.109,1
 2026-03-01,Singapore,0.0,0
@@ -9478,7 +9478,7 @@ month,country,share,reports
 2026-09-01,Sweden,0.336,17
 2026-10-01,Sweden,0.534,26
 2026-11-01,Sweden,0.504,22
-2026-12-01,Sweden,0.0,0
+2026-12-01,Sweden,0.278,1
 2017-01-01,Syria,0.023,5
 2017-02-01,Syria,0.193,36
 2017-03-01,Syria,0.086,17
@@ -10317,7 +10317,7 @@ month,country,share,reports
 2026-08-01,Uganda,0.098,1
 2026-09-01,Uganda,0.0,0
 2026-10-01,Uganda,0.089,1
-2026-11-01,Uganda,0.388,4
+2026-11-01,Uganda,0.387,4
 2026-12-01,Uganda,0.0,0
 2017-01-01,United Kingdom,0.188,74
 2017-02-01,United Kingdom,0.236,85
@@ -10438,7 +10438,7 @@ month,country,share,reports
 2026-09-01,United Kingdom,0.117,24
 2026-10-01,United Kingdom,0.228,45
 2026-11-01,United Kingdom,0.208,40
-2026-12-01,United Kingdom,0.67,5
+2026-12-01,United Kingdom,0.466,7
 2017-01-01,Ukraine,0.072,10
 2017-02-01,Ukraine,0.112,20
 2017-03-01,Ukraine,0.227,38
@@ -10678,7 +10678,7 @@ month,country,share,reports
 2026-09-01,United States,0.233,238
 2026-10-01,United States,0.311,340
 2026-11-01,United States,0.271,264
-2026-12-01,United States,0.287,11
+2026-12-01,United States,0.188,15
 2017-01-01,Venezuela,0.49,25
 2017-02-01,Venezuela,0.58,32
 2017-03-01,Venezuela,1.138,75
@@ -10918,7 +10918,7 @@ month,country,share,reports
 2026-09-01,Vietnam,0.294,4
 2026-10-01,Vietnam,0.5,7
 2026-11-01,Vietnam,0.331,5
-2026-12-01,Vietnam,0.0,0
+2026-12-01,Vietnam,0.906,1
 2017-01-01,West Bank,0.064,1
 2017-02-01,West Bank,0.175,3
 2017-03-01,West Bank,0.715,11
