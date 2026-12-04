@@ -1,50 +1,49 @@
 country,country_fr,region,region_fr,tracked,reports,active_days,reports_per_week,data,share,usual,percentile,percentile_season,tier,signal,located,run_days,far_days_year,press,articles
-Albania,Albanie,Europe,Europe,1,16,5,2.4,moderate,3.612,0.0,97.0,94.6,elevated,,15,16,65,,15
-Italy,Italie,Europe,Europe,1,18,6,8.8,rich,0.839,0.329,91.5,91.1,elevated,,17,52,36,,14
-France,France,Europe,Europe,1,11,6,10.8,rich,0.598,0.184,92.2,87.8,elevated,,6,81,72,,11
-Mexico,Mexique,Americas,Amériques,1,8,4,6.8,rich,0.529,0.285,81.5,93.4,elevated,,7,1,11,,8
-Peru,Pérou,Americas,Amériques,1,2,2,0.6,thin,0.745,0.0,92.1,94.8,usual,held back,1,0,9,,2
-Singapore,Singapour,Asia and Pacific,Asie et Pacifique,1,2,1,0.3,thin,0.716,0.0,94.2,91.3,usual,held back,2,0,6,,1
-Belgium,Belgique,Europe,Europe,1,3,3,1.3,moderate,0.458,0.0,89.9,93.0,usual,held back,0,0,32,,3
-Egypt,Égypte,Middle East and North Africa,Moyen-Orient et Afrique du Nord,1,2,2,1.2,moderate,0.303,0.038,93.6,89.5,usual,held back,2,0,0,closed,2
-United Arab Emirates,Émirats arabes unis,Middle East and North Africa,Moyen-Orient et Afrique du Nord,1,1,1,0.3,thin,0.408,0.0,91.9,89.5,usual,held back,1,0,0,closed,1
-Philippines,Philippines,Asia and Pacific,Asie et Pacifique,1,3,2,1.3,moderate,0.415,0.119,88.0,93.2,usual,held back,3,0,12,,2
-New Zealand,Nouvelle-Zélande,Asia and Pacific,Asie et Pacifique,1,1,1,0.5,thin,0.288,0.0,87.7,83.9,usual,held back,0,0,0,,1
-Azerbaijan,Azerbaïdjan,Asia and Pacific,Asie et Pacifique,1,1,1,0.3,thin,0.194,0.0,88.8,83.8,usual,held back,0,0,0,closed,1
-Brazil,Brésil,Americas,Amériques,1,4,3,2.3,moderate,0.309,0.146,83.1,85.1,usual,held back,2,0,27,,3
-Senegal,Sénégal,Sub-Saharan Africa,Afrique subsaharienne,1,1,1,0.4,thin,0.627,0.0,84.6,82.5,usual,held back,1,0,14,,1
-Slovakia,Slovaquie,Europe,Europe,1,1,1,0.3,thin,1.186,0.0,93.5,81.5,usual,held back,0,0,0,,1
-Iraq,Irak,Middle East and North Africa,Moyen-Orient et Afrique du Nord,1,2,1,0.5,thin,0.434,0.0,91.9,78.2,usual,,0,0,0,,1
-Portugal,Portugal,Europe,Europe,1,1,1,0.7,thin,0.318,0.0,78.6,77.7,usual,,1,0,1,,1
-Russia,Russie,Europe,Europe,1,7,4,3.5,rich,0.125,0.053,89.7,76.2,usual,,0,0,3,closed,5
-Vietnam,Viêt Nam,Asia and Pacific,Asie et Pacifique,1,2,2,2.9,moderate,0.627,0.328,72.9,93.9,usual,,1,0,6,closed,2
-Serbia,Serbie,Europe,Europe,1,5,4,5.4,rich,1.907,0.782,70.0,90.0,usual,,5,0,0,,5
-Ireland,Irlande,Europe,Europe,1,2,1,2.2,moderate,0.291,0.159,69.9,78.6,usual,,2,0,3,,2
-Croatia,Croatie,Europe,Europe,1,1,1,0.5,thin,0.314,0.0,74.7,69.9,usual,,1,0,0,,1
-Indonesia,Indonésie,Asia and Pacific,Asie et Pacifique,1,3,2,6.2,rich,0.374,0.221,69.8,81.7,usual,,3,0,40,,3
-South Korea,Corée du Sud,Asia and Pacific,Asie et Pacifique,1,2,1,1.8,moderate,0.226,0.117,69.6,72.1,usual,,2,0,9,,1
-Ukraine,Ukraine,Europe,Europe,1,6,3,2.9,moderate,0.137,0.052,91.5,69.4,usual,,5,0,0,,5
-Greece,Grèce,Europe,Europe,1,6,4,5.3,rich,0.611,0.378,70.5,67.7,usual,,5,0,16,,5
-Netherlands,Pays-Bas,Europe,Europe,1,1,1,1.1,moderate,0.216,0.0,64.4,72.1,usual,,0,0,4,,1
-Germany,Allemagne,Europe,Europe,1,3,2,3.6,rich,0.184,0.132,65.1,64.0,usual,,3,0,47,,2
-Chile,Chili,Americas,Amériques,1,1,1,0.8,thin,0.426,0.0,64.2,60.3,usual,,1,0,21,,1
-Poland,Pologne,Europe,Europe,1,1,1,0.8,thin,0.104,0.0,61.2,59.0,usual,,1,0,5,,1
-United Kingdom,Royaume-Uni,Europe,Europe,1,9,4,9.8,rich,0.21,0.159,68.4,58.3,usual,,9,0,0,,5
-India,Inde,Asia and Pacific,Asie et Pacifique,1,35,7,48.7,rich,0.704,0.653,54.6,70.7,usual,,35,0,76,,25
-Iran,Iran,Middle East and North Africa,Moyen-Orient et Afrique du Nord,1,5,2,5.1,rich,0.273,0.108,75.0,53.7,usual,,3,0,19,closed,3
-Argentina,Argentine,Americas,Amériques,1,1,1,1.8,moderate,0.112,0.122,47.5,53.9,usual,,1,0,17,,1
-Sweden,Suède,Europe,Europe,1,3,2,3.4,rich,0.278,0.294,47.1,51.8,usual,,2,0,0,,3
-China,Chine,Asia and Pacific,Asie et Pacifique,1,4,2,3.7,rich,0.122,0.102,57.8,45.9,usual,,3,0,3,closed,4
-Bangladesh,Bangladesh,Asia and Pacific,Asie et Pacifique,1,6,2,16.5,rich,0.998,1.221,44.2,57.6,usual,,6,0,0,,3
-Canada,Canada,Americas,Amériques,1,3,3,5.9,rich,0.149,0.187,42.3,36.9,usual,,0,0,3,,3
-Pakistan,Pakistan,Asia and Pacific,Asie et Pacifique,1,3,1,4.1,rich,0.203,0.144,60.9,36.3,usual,,3,0,9,,1
-Colombia,Colombie,Americas,Amériques,1,1,1,1.2,moderate,0.113,0.109,50.6,35.2,usual,,1,0,0,,1
-Spain,Espagne,Europe,Europe,1,3,3,3.4,rich,0.116,0.136,44.4,33.0,usual,,2,0,9,,3
-South Africa,Afrique du Sud,Sub-Saharan Africa,Afrique subsaharienne,1,1,1,4.1,rich,0.132,0.318,27.1,29.2,usual,,1,0,11,,1
-United States,États-Unis,Americas,Amériques,1,37,7,102.0,rich,0.205,0.263,25.4,31.2,usual,,29,0,14,,30
-Nigeria,Nigeria,Sub-Saharan Africa,Afrique subsaharienne,1,2,2,5.1,rich,0.074,0.164,20.3,27.3,usual,,2,0,1,,2
-Australia,Australie,Asia and Pacific,Asie et Pacifique,1,1,1,3.6,rich,0.061,0.115,33.7,17.9,usual,,1,0,18,,1
-Israel,Israël,Middle East and North Africa,Moyen-Orient et Afrique du Nord,1,9,5,49.7,rich,0.225,0.446,14.9,45.8,usual,,7,0,0,,5
+Albania,Albanie,Europe,Europe,1,14,4,2.4,moderate,3.088,0.0,96.6,94.6,elevated,,13,17,65,,13
+Italy,Italie,Europe,Europe,1,19,7,8.9,rich,0.904,0.329,92.7,92.1,elevated,,18,53,36,,15
+Mexico,Mexique,Americas,Amériques,1,8,4,6.8,rich,0.529,0.285,81.5,93.4,elevated,,8,2,11,,8
+Egypt,Égypte,Middle East and North Africa,Moyen-Orient et Afrique du Nord,1,2,2,1.2,moderate,0.327,0.038,94.3,90.6,usual,held back,2,0,0,closed,2
+Singapore,Singapour,Asia and Pacific,Asie et Pacifique,1,2,1,0.3,thin,0.623,0.0,93.3,89.9,usual,held back,2,0,6,,1
+Belgium,Belgique,Europe,Europe,1,3,3,1.3,moderate,0.455,0.0,89.8,92.6,usual,held back,0,0,32,,3
+Philippines,Philippines,Asia and Pacific,Asie et Pacifique,1,3,2,1.3,moderate,0.42,0.12,88.1,93.4,usual,held back,3,0,12,,2
+New Zealand,Nouvelle-Zélande,Asia and Pacific,Asie et Pacifique,1,1,1,0.5,thin,0.296,0.0,87.7,83.9,usual,held back,0,0,0,,1
+Azerbaijan,Azerbaïdjan,Asia and Pacific,Asie et Pacifique,1,1,1,0.3,thin,0.182,0.0,87.7,82.8,usual,held back,0,0,0,closed,1
+Peru,Pérou,Americas,Amériques,1,1,1,0.6,thin,0.377,0.0,86.0,82.7,usual,held back,0,0,9,,1
+Senegal,Sénégal,Sub-Saharan Africa,Afrique subsaharienne,1,1,1,0.4,thin,0.581,0.0,84.5,82.7,usual,held back,1,0,14,,1
+Slovakia,Slovaquie,Europe,Europe,1,1,1,0.3,thin,1.198,0.0,93.5,81.5,usual,held back,0,0,0,,1
+Iraq,Irak,Middle East and North Africa,Moyen-Orient et Afrique du Nord,1,2,1,0.5,thin,0.469,0.0,93.1,79.2,usual,,0,0,0,,1
+France,France,Europe,Europe,1,9,6,10.9,rich,0.485,0.184,89.6,77.9,usual,,5,0,72,,9
+Portugal,Portugal,Europe,Europe,1,1,1,0.7,thin,0.316,0.0,78.3,77.1,usual,,1,0,1,,1
+Indonesia,Indonésie,Asia and Pacific,Asie et Pacifique,1,4,3,6.2,rich,0.49,0.221,75.1,89.5,usual,,4,0,40,,4
+Russia,Russie,Europe,Europe,1,7,4,3.5,rich,0.122,0.053,89.1,74.4,usual,,0,0,3,closed,5
+Germany,Allemagne,Europe,Europe,1,4,3,3.6,rich,0.235,0.132,74.6,73.2,usual,,4,0,47,,3
+Vietnam,Viêt Nam,Asia and Pacific,Asie et Pacifique,1,2,2,2.9,moderate,0.62,0.329,72.4,93.9,usual,,1,0,6,closed,2
+Croatia,Croatie,Europe,Europe,1,1,1,0.5,thin,0.322,0.0,74.9,70.5,usual,,1,0,0,,1
+Ukraine,Ukraine,Europe,Europe,1,6,3,2.9,moderate,0.138,0.052,91.7,70.3,usual,,5,0,0,,5
+South Korea,Corée du Sud,Asia and Pacific,Asie et Pacifique,1,2,1,1.8,moderate,0.226,0.117,69.5,72.1,usual,,2,0,9,,1
+United Kingdom,Royaume-Uni,Europe,Europe,1,10,4,9.8,rich,0.229,0.159,74.7,66.2,usual,,10,0,0,,6
+Netherlands,Pays-Bas,Europe,Europe,1,1,1,1.1,moderate,0.221,0.0,65.5,73.2,usual,,0,0,4,,1
+India,Inde,Asia and Pacific,Asie et Pacifique,1,42,7,48.7,rich,0.849,0.653,64.2,78.0,usual,,40,0,76,,30
+Greece,Grèce,Europe,Europe,1,5,4,5.2,rich,0.512,0.378,64.5,62.4,usual,,4,0,16,,5
+Chile,Chili,Americas,Amériques,1,1,1,0.8,thin,0.411,0.0,64.0,59.8,usual,,1,0,21,,1
+Poland,Pologne,Europe,Europe,1,1,1,0.8,thin,0.101,0.0,60.9,57.9,usual,,1,0,5,,1
+Serbia,Serbie,Europe,Europe,1,3,3,5.4,rich,1.168,0.785,57.5,85.4,usual,,3,0,0,,3
+Brazil,Brésil,Americas,Amériques,1,2,2,2.3,moderate,0.161,0.146,53.6,57.2,usual,,2,0,27,,2
+Argentina,Argentine,Americas,Amériques,1,1,1,1.8,moderate,0.112,0.122,47.6,53.7,usual,,1,0,17,,1
+Pakistan,Pakistan,Asia and Pacific,Asie et Pacifique,1,4,2,4.1,rich,0.276,0.144,71.5,45.6,usual,,4,0,9,,2
+China,Chine,Asia and Pacific,Asie et Pacifique,1,4,2,3.7,rich,0.118,0.102,56.9,44.5,usual,,3,0,3,closed,4
+Iran,Iran,Middle East and North Africa,Moyen-Orient et Afrique du Nord,1,3,1,5.2,rich,0.164,0.108,62.0,42.6,usual,,3,0,19,closed,2
+United States,États-Unis,Americas,Amériques,1,48,7,102.0,rich,0.243,0.263,41.4,53.9,usual,,34,0,14,,36
+Canada,Canada,Americas,Amériques,1,3,3,5.9,rich,0.151,0.187,42.5,38.6,usual,,0,0,3,,3
+Colombia,Colombie,Americas,Amériques,1,1,1,1.2,moderate,0.119,0.109,52.6,36.5,usual,,1,0,0,,1
+Spain,Espagne,Europe,Europe,1,3,3,3.4,rich,0.118,0.136,45.3,34.5,usual,,2,0,9,,3
+Israel,Israël,Middle East and North Africa,Moyen-Orient et Afrique du Nord,1,13,5,49.7,rich,0.317,0.446,28.7,61.4,usual,,10,0,0,,6
+South Africa,Afrique du Sud,Sub-Saharan Africa,Afrique subsaharienne,1,1,1,4.1,rich,0.134,0.317,27.4,29.9,usual,,0,0,11,,1
+Bangladesh,Bangladesh,Asia and Pacific,Asie et Pacifique,1,3,2,16.5,rich,0.49,1.221,25.9,37.3,usual,,3,0,0,,2
+Nigeria,Nigeria,Sub-Saharan Africa,Afrique subsaharienne,1,2,2,5.0,rich,0.076,0.164,21.2,29.0,usual,,2,0,1,,2
+Australia,Australie,Asia and Pacific,Asie et Pacifique,1,1,1,3.6,rich,0.063,0.115,34.2,18.6,usual,,1,0,18,,1
+Sweden,Suède,Europe,Europe,1,1,1,3.4,rich,0.092,0.294,15.3,28.4,usual,,1,0,0,,1
+United Arab Emirates,Émirats arabes unis,Middle East and North Africa,Moyen-Orient et Afrique du Nord,1,0,0,0.3,thin,0.0,0.0,0.0,0.0,usual,,0,0,0,closed,0
 Afghanistan,Afghanistan,Asia and Pacific,Asie et Pacifique,1,0,0,0.3,thin,0.0,0.0,0.0,0.0,usual,,0,0,0,closed,0
 Algeria,Algérie,Middle East and North Africa,Moyen-Orient et Afrique du Nord,1,0,0,0.3,thin,0.0,0.0,0.0,0.0,usual,,0,0,0,,0
 Austria,Autriche,Europe,Europe,1,0,0,0.4,thin,0.0,0.0,0.0,0.0,usual,,0,0,6,,0
@@ -57,7 +56,8 @@ Cuba,Cuba,Americas,Amériques,1,0,0,0.7,thin,0.0,0.0,0.0,0.0,usual,,0,0,12,close
 Cyprus,Chypre,Europe,Europe,1,0,0,0.5,thin,0.0,0.0,0.0,0.0,usual,,0,0,4,,0
 Denmark,Danemark,Europe,Europe,1,0,0,0.4,thin,0.0,0.0,0.0,0.0,usual,,0,0,9,,0
 Ecuador,Équateur,Americas,Amériques,1,0,0,0.4,thin,0.0,0.0,0.0,0.0,usual,,0,0,0,,0
-Czechia,Tchéquie,Europe,Europe,1,0,0,0.6,thin,0.0,0.0,0.0,0.0,usual,,0,0,23,,0
+Ireland,Irlande,Europe,Europe,1,0,0,2.2,moderate,0.0,0.158,0.0,0.0,usual,,0,0,3,,0
+Czechia,Tchéquie,Europe,Europe,1,0,0,0.7,thin,0.0,0.0,0.0,0.0,usual,,0,0,23,,0
 Finland,Finlande,Europe,Europe,1,0,0,0.4,thin,0.0,0.0,0.0,0.0,usual,,0,0,0,,0
 Georgia,Géorgie,Asia and Pacific,Asie et Pacifique,1,0,0,0.7,thin,0.0,0.0,0.0,0.0,usual,,0,0,3,,0
 Ghana,Ghana,Sub-Saharan Africa,Afrique subsaharienne,1,0,0,0.9,thin,0.0,0.0,0.0,0.0,usual,,0,0,3,,0
@@ -86,7 +86,7 @@ Syria,Syrie,Middle East and North Africa,Moyen-Orient et Afrique du Nord,1,0,0,0
 Switzerland,Suisse,Europe,Europe,1,0,0,0.8,thin,0.0,0.0,0.0,0.0,usual,,0,0,0,,0
 Thailand,Thaïlande,Asia and Pacific,Asie et Pacifique,1,0,0,0.4,thin,0.0,0.0,0.0,0.0,usual,,0,0,0,,0
 Tunisia,Tunisie,Middle East and North Africa,Moyen-Orient et Afrique du Nord,1,0,0,0.3,thin,0.0,0.0,0.0,0.0,usual,,0,0,0,,0
-Turkey,Turquie,Middle East and North Africa,Moyen-Orient et Afrique du Nord,1,0,0,3.0,rich,0.0,0.073,0.0,0.0,usual,,0,0,0,closed,0
+Turkey,Turquie,Middle East and North Africa,Moyen-Orient et Afrique du Nord,1,0,0,3.0,rich,0.0,0.074,0.0,0.0,usual,,0,0,0,closed,0
 Taiwan,Taïwan,Asia and Pacific,Asie et Pacifique,1,0,0,0.3,thin,0.0,0.0,0.0,0.0,usual,,0,0,0,,0
 Uganda,Ouganda,Sub-Saharan Africa,Afrique subsaharienne,1,0,0,0.3,thin,0.0,0.0,0.0,0.0,usual,,0,0,0,,0
 Venezuela,Venezuela,Americas,Amériques,1,0,0,1.6,moderate,0.0,0.118,0.0,0.0,usual,,0,0,2,closed,0
