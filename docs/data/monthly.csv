@@ -358,7 +358,7 @@ month,country,share,reports
 2026-09-01,Algeria,0.338,2
 2026-10-01,Algeria,0.505,3
 2026-11-01,Algeria,0.0,0
-2026-12-01,Algeria,0.0,0
+2026-12-01,Algeria,0.57,1
 2017-01-01,Azerbaijan,0.048,1
 2017-02-01,Azerbaijan,0.0,0
 2017-03-01,Azerbaijan,0.081,2
@@ -478,7 +478,7 @@ month,country,share,reports
 2026-09-01,Azerbaijan,0.0,0
 2026-10-01,Azerbaijan,0.888,19
 2026-11-01,Azerbaijan,0.161,3
-2026-12-01,Azerbaijan,0.147,1
+2026-12-01,Azerbaijan,0.131,1
 2017-01-01,Albania,0.254,6
 2017-02-01,Albania,0.963,30
 2017-03-01,Albania,0.783,24
@@ -598,7 +598,7 @@ month,country,share,reports
 2026-09-01,Albania,0.414,5
 2026-10-01,Albania,12.022,217
 2026-11-01,Albania,3.984,57
-2026-12-01,Albania,1.49,6
+2026-12-01,Albania,1.932,9
 2017-01-01,Argentina,0.119,6
 2017-02-01,Argentina,0.265,14
 2017-03-01,Argentina,0.239,14
@@ -718,7 +718,7 @@ month,country,share,reports
 2026-09-01,Argentina,0.125,5
 2026-10-01,Argentina,0.876,37
 2026-11-01,Argentina,0.166,7
-2026-12-01,Argentina,0.109,1
+2026-12-01,Argentina,0.095,1
 2017-01-01,Australia,0.094,14
 2017-02-01,Australia,0.119,21
 2017-03-01,Australia,0.183,32
@@ -958,7 +958,7 @@ month,country,share,reports
 2026-09-01,Austria,0.191,2
 2026-10-01,Austria,1.218,14
 2026-11-01,Austria,0.914,11
-2026-12-01,Austria,0.0,0
+2026-12-01,Austria,0.631,2
 2017-01-01,Belgium,0.184,8
 2017-02-01,Belgium,0.073,4
 2017-03-01,Belgium,0.126,8
@@ -1078,7 +1078,7 @@ month,country,share,reports
 2026-09-01,Belgium,0.16,3
 2026-10-01,Belgium,3.739,91
 2026-11-01,Belgium,0.367,10
-2026-12-01,Belgium,0.124,1
+2026-12-01,Belgium,0.108,1
 2017-01-01,Bangladesh,0.416,20
 2017-02-01,Bangladesh,0.474,22
 2017-03-01,Bangladesh,0.654,32
@@ -1198,7 +1198,7 @@ month,country,share,reports
 2026-09-01,Bangladesh,0.295,6
 2026-10-01,Bangladesh,0.417,8
 2026-11-01,Bangladesh,0.888,23
-2026-12-01,Bangladesh,0.731,5
+2026-12-01,Bangladesh,0.656,5
 2017-01-01,Bosnia and Herzegovina,0.0,0
 2017-02-01,Bosnia and Herzegovina,0.416,2
 2017-03-01,Bosnia and Herzegovina,0.0,0
@@ -1678,7 +1678,7 @@ month,country,share,reports
 2026-09-01,Brazil,0.074,4
 2026-10-01,Brazil,0.617,48
 2026-11-01,Brazil,0.331,18
-2026-12-01,Brazil,0.068,1
+2026-12-01,Brazil,0.059,1
 2017-01-01,Bulgaria,0.046,1
 2017-02-01,Bulgaria,0.0,0
 2017-03-01,Bulgaria,0.0,0
@@ -1918,7 +1918,7 @@ month,country,share,reports
 2026-09-01,Canada,0.142,15
 2026-10-01,Canada,0.294,29
 2026-11-01,Canada,0.401,35
-2026-12-01,Canada,0.085,2
+2026-12-01,Canada,0.109,3
 2017-01-01,Sri Lanka,0.658,12
 2017-02-01,Sri Lanka,2.308,43
 2017-03-01,Sri Lanka,0.583,14
@@ -2158,7 +2158,7 @@ month,country,share,reports
 2026-09-01,China,0.17,22
 2026-10-01,China,0.124,12
 2026-11-01,China,0.043,7
-2026-12-01,China,0.072,3
+2026-12-01,China,0.065,3
 2017-01-01,Chile,0.186,6
 2017-02-01,Chile,0.368,9
 2017-03-01,Chile,0.518,19
@@ -2278,7 +2278,7 @@ month,country,share,reports
 2026-09-01,Chile,0.787,8
 2026-10-01,Chile,1.279,12
 2026-11-01,Chile,0.728,7
-2026-12-01,Chile,0.392,1
+2026-12-01,Chile,0.339,1
 2017-01-01,Colombia,0.141,7
 2017-02-01,Colombia,0.161,8
 2017-03-01,Colombia,0.219,12
@@ -2758,7 +2758,7 @@ month,country,share,reports
 2026-09-01,Denmark,0.156,3
 2026-10-01,Denmark,0.0,0
 2026-11-01,Denmark,1.234,19
-2026-12-01,Denmark,0.334,1
+2026-12-01,Denmark,0.288,1
 2017-01-01,Ecuador,0.202,3
 2017-02-01,Ecuador,0.068,1
 2017-03-01,Ecuador,0.208,3
@@ -3118,7 +3118,7 @@ month,country,share,reports
 2026-09-01,Ireland,0.319,11
 2026-10-01,Ireland,0.381,12
 2026-11-01,Ireland,0.367,14
-2026-12-01,Ireland,0.119,1
+2026-12-01,Ireland,0.104,1
 2017-01-01,Czechia,0.435,10
 2017-02-01,Czechia,0.1,2
 2017-03-01,Czechia,0.218,5
@@ -3478,7 +3478,7 @@ month,country,share,reports
 2026-09-01,France,1.475,123
 2026-10-01,France,7.159,768
 2026-11-01,France,2.154,182
-2026-12-01,France,0.713,17
+2026-12-01,France,0.786,21
 2017-01-01,Georgia,0.0,0
 2017-02-01,Georgia,0.6,3
 2017-03-01,Georgia,1.334,9
@@ -3838,7 +3838,7 @@ month,country,share,reports
 2026-09-01,Germany,0.413,35
 2026-10-01,Germany,0.646,46
 2026-11-01,Germany,0.403,30
-2026-12-01,Germany,0.146,3
+2026-12-01,Germany,0.168,4
 2017-01-01,Greece,0.355,26
 2017-02-01,Greece,0.457,33
 2017-03-01,Greece,0.714,51
@@ -3958,7 +3958,7 @@ month,country,share,reports
 2026-09-01,Greece,0.703,30
 2026-10-01,Greece,1.678,86
 2026-11-01,Greece,1.163,50
-2026-12-01,Greece,0.885,10
+2026-12-01,Greece,0.787,10
 2017-01-01,Gaza,0.0,0
 2017-02-01,Gaza,0.0,0
 2017-03-01,Gaza,0.0,0
@@ -4306,7 +4306,7 @@ month,country,share,reports
 2025-09-01,Hong Kong,0.58,2
 2025-10-01,Hong Kong,0.0,0
 2025-11-01,Hong Kong,0.0,0
-2025-12-01,Hong Kong,0.169,1
+2025-12-01,Hong Kong,0.168,1
 2026-01-01,Hong Kong,0.0,0
 2026-02-01,Hong Kong,0.616,3
 2026-03-01,Hong Kong,0.293,1
@@ -4438,7 +4438,7 @@ month,country,share,reports
 2026-09-01,Croatia,0.084,1
 2026-10-01,Croatia,0.243,3
 2026-11-01,Croatia,0.675,9
-2026-12-01,Croatia,0.0,0
+2026-12-01,Croatia,0.219,1
 2017-01-01,Hungary,0.055,1
 2017-02-01,Hungary,0.049,1
 2017-03-01,Hungary,0.204,5
@@ -4678,7 +4678,7 @@ month,country,share,reports
 2026-09-01,Indonesia,0.31,11
 2026-10-01,Indonesia,1.847,62
 2026-11-01,Indonesia,0.609,21
-2026-12-01,Indonesia,0.703,7
+2026-12-01,Indonesia,0.62,7
 2017-01-01,India,1.059,321
 2017-02-01,India,1.46,398
 2017-03-01,India,0.948,295
@@ -4798,7 +4798,7 @@ month,country,share,reports
 2026-09-01,India,1.777,376
 2026-10-01,India,2.761,633
 2026-11-01,India,0.66,134
-2026-12-01,India,0.858,48
+2026-12-01,India,0.77,49
 2017-01-01,Iran,0.146,19
 2017-02-01,Iran,0.173,24
 2017-03-01,Iran,0.103,10
@@ -4918,7 +4918,7 @@ month,country,share,reports
 2026-09-01,Iran,0.081,10
 2026-10-01,Iran,0.253,25
 2026-11-01,Iran,0.063,7
-2026-12-01,Iran,0.219,5
+2026-12-01,Iran,0.27,7
 2017-01-01,Israel,0.197,43
 2017-02-01,Israel,0.287,59
 2017-03-01,Israel,0.328,66
@@ -5038,7 +5038,7 @@ month,country,share,reports
 2026-09-01,Israel,0.402,64
 2026-10-01,Israel,0.502,91
 2026-11-01,Israel,0.385,57
-2026-12-01,Israel,0.313,14
+2026-12-01,Israel,0.279,14
 2017-01-01,Italy,0.129,15
 2017-02-01,Italy,0.301,34
 2017-03-01,Italy,0.293,38
@@ -5158,7 +5158,7 @@ month,country,share,reports
 2026-09-01,Italy,0.356,27
 2026-10-01,Italy,2.693,234
 2026-11-01,Italy,1.407,121
-2026-12-01,Italy,0.911,20
+2026-12-01,Italy,0.893,22
 2017-01-01,Iraq,0.315,39
 2017-02-01,Iraq,0.415,45
 2017-03-01,Iraq,0.254,29
@@ -5278,7 +5278,7 @@ month,country,share,reports
 2026-09-01,Iraq,0.0,0
 2026-10-01,Iraq,0.279,4
 2026-11-01,Iraq,0.976,16
-2026-12-01,Iraq,0.983,4
+2026-12-01,Iraq,0.822,4
 2017-01-01,Japan,0.128,10
 2017-02-01,Japan,0.074,6
 2017-03-01,Japan,0.226,20
@@ -6718,7 +6718,7 @@ month,country,share,reports
 2026-09-01,Mexico,0.864,59
 2026-10-01,Mexico,0.29,21
 2026-11-01,Mexico,0.193,13
-2026-12-01,Mexico,0.655,11
+2026-12-01,Mexico,0.626,12
 2017-01-01,Malaysia,0.026,1
 2017-02-01,Malaysia,0.087,5
 2017-03-01,Malaysia,0.016,1
@@ -6838,7 +6838,7 @@ month,country,share,reports
 2026-09-01,Malaysia,0.0,0
 2026-10-01,Malaysia,0.067,1
 2026-11-01,Malaysia,0.134,2
-2026-12-01,Malaysia,0.0,0
+2026-12-01,Malaysia,0.213,1
 2017-01-01,Nigeria,0.394,63
 2017-02-01,Nigeria,0.387,56
 2017-03-01,Nigeria,0.465,74
@@ -6958,7 +6958,7 @@ month,country,share,reports
 2026-09-01,Nigeria,0.177,20
 2026-10-01,Nigeria,0.171,20
 2026-11-01,Nigeria,0.215,23
-2026-12-01,Nigeria,0.074,2
+2026-12-01,Nigeria,0.064,2
 2017-01-01,Netherlands,0.159,6
 2017-02-01,Netherlands,0.297,11
 2017-03-01,Netherlands,0.114,10
@@ -7558,7 +7558,7 @@ month,country,share,reports
 2026-09-01,New Zealand,0.0,0
 2026-10-01,New Zealand,0.063,1
 2026-11-01,New Zealand,0.257,4
-2026-12-01,New Zealand,0.573,2
+2026-12-01,New Zealand,0.494,2
 2017-01-01,Peru,0.242,7
 2017-02-01,Peru,0.135,5
 2017-03-01,Peru,0.437,19
@@ -7798,7 +7798,7 @@ month,country,share,reports
 2026-09-01,Pakistan,0.104,6
 2026-10-01,Pakistan,0.086,5
 2026-11-01,Pakistan,0.276,15
-2026-12-01,Pakistan,0.266,6
+2026-12-01,Pakistan,0.239,6
 2017-01-01,Poland,0.989,47
 2017-02-01,Poland,0.273,12
 2017-03-01,Poland,0.863,50
@@ -7918,7 +7918,7 @@ month,country,share,reports
 2026-09-01,Poland,0.028,1
 2026-10-01,Poland,0.163,6
 2026-11-01,Poland,0.044,2
-2026-12-01,Poland,0.091,1
+2026-12-01,Poland,0.081,1
 2017-01-01,Panama,0.0,0
 2017-02-01,Panama,0.306,4
 2017-03-01,Panama,0.295,4
@@ -8398,7 +8398,7 @@ month,country,share,reports
 2026-09-01,Serbia,1.032,15
 2026-10-01,Serbia,5.008,72
 2026-11-01,Serbia,1.978,25
-2026-12-01,Serbia,1.7,5
+2026-12-01,Serbia,1.469,5
 2017-01-01,Romania,0.448,37
 2017-02-01,Romania,0.263,25
 2017-03-01,Romania,0.229,20
@@ -8518,7 +8518,7 @@ month,country,share,reports
 2026-09-01,Romania,0.134,4
 2026-10-01,Romania,0.03,1
 2026-11-01,Romania,0.193,6
-2026-12-01,Romania,0.125,1
+2026-12-01,Romania,0.215,2
 2017-01-01,Philippines,0.122,10
 2017-02-01,Philippines,0.27,21
 2017-03-01,Philippines,0.332,27
@@ -8638,7 +8638,7 @@ month,country,share,reports
 2026-09-01,Philippines,0.642,15
 2026-10-01,Philippines,0.237,7
 2026-11-01,Philippines,0.236,10
-2026-12-01,Philippines,0.282,2
+2026-12-01,Philippines,0.249,2
 2017-01-01,Russia,0.081,28
 2017-02-01,Russia,0.072,25
 2017-03-01,Russia,0.152,59
@@ -8758,7 +8758,7 @@ month,country,share,reports
 2026-09-01,Russia,0.076,18
 2026-10-01,Russia,0.172,45
 2026-11-01,Russia,0.044,11
-2026-12-01,Russia,0.072,5
+2026-12-01,Russia,0.064,5
 2017-01-01,South Africa,0.719,46
 2017-02-01,South Africa,0.664,52
 2017-03-01,South Africa,0.954,80
@@ -8878,7 +8878,7 @@ month,country,share,reports
 2026-09-01,South Africa,0.372,15
 2026-10-01,South Africa,0.176,7
 2026-11-01,South Africa,0.24,9
-2026-12-01,South Africa,0.103,1
+2026-12-01,South Africa,0.089,1
 2017-01-01,Senegal,0.0,0
 2017-02-01,Senegal,0.215,2
 2017-03-01,Senegal,0.595,7
@@ -9238,7 +9238,7 @@ month,country,share,reports
 2026-09-01,Spain,0.31,24
 2026-10-01,Spain,0.578,48
 2026-11-01,Spain,0.333,28
-2026-12-01,Spain,0.098,2
+2026-12-01,Spain,0.088,2
 2017-01-01,Sudan,0.829,25
 2017-02-01,Sudan,0.692,20
 2017-03-01,Sudan,0.222,7
@@ -9358,7 +9358,7 @@ month,country,share,reports
 2026-09-01,Sudan,0.0,0
 2026-10-01,Sudan,0.0,0
 2026-11-01,Sudan,0.269,3
-2026-12-01,Sudan,0.0,0
+2026-12-01,Sudan,0.574,2
 2017-01-01,Sweden,0.187,10
 2017-02-01,Sweden,0.124,8
 2017-03-01,Sweden,0.385,21
@@ -9478,7 +9478,7 @@ month,country,share,reports
 2026-09-01,Sweden,0.336,17
 2026-10-01,Sweden,0.534,26
 2026-11-01,Sweden,0.503,22
-2026-12-01,Sweden,0.165,2
+2026-12-01,Sweden,0.291,4
 2017-01-01,Syria,0.023,5
 2017-02-01,Syria,0.193,36
 2017-03-01,Syria,0.086,17
@@ -9718,7 +9718,7 @@ month,country,share,reports
 2026-09-01,Switzerland,0.223,4
 2026-10-01,Switzerland,0.399,7
 2026-11-01,Switzerland,0.414,7
-2026-12-01,Switzerland,0.175,1
+2026-12-01,Switzerland,0.157,1
 2017-01-01,Thailand,0.254,6
 2017-02-01,Thailand,0.13,3
 2017-03-01,Thailand,0.2,5
@@ -10078,7 +10078,7 @@ month,country,share,reports
 2026-09-01,Turkey,0.051,3
 2026-10-01,Turkey,0.183,12
 2026-11-01,Turkey,0.103,7
-2026-12-01,Turkey,0.0,0
+2026-12-01,Turkey,0.115,2
 2017-01-01,Taiwan,0.275,7
 2017-02-01,Taiwan,0.588,9
 2017-03-01,Taiwan,0.251,4
@@ -10438,7 +10438,7 @@ month,country,share,reports
 2026-09-01,United Kingdom,0.117,24
 2026-10-01,United Kingdom,0.228,45
 2026-11-01,United Kingdom,0.207,40
-2026-12-01,United Kingdom,0.342,19
+2026-12-01,United Kingdom,0.346,22
 2017-01-01,Ukraine,0.072,10
 2017-02-01,Ukraine,0.112,20
 2017-03-01,Ukraine,0.227,38
@@ -10558,7 +10558,7 @@ month,country,share,reports
 2026-09-01,Ukraine,0.056,10
 2026-10-01,Ukraine,0.13,27
 2026-11-01,Ukraine,0.08,17
-2026-12-01,Ukraine,0.06,3
+2026-12-01,Ukraine,0.07,4
 2017-01-01,United States,0.302,704
 2017-02-01,United States,0.504,1166
 2017-03-01,United States,0.384,902
@@ -10678,7 +10678,7 @@ month,country,share,reports
 2026-09-01,United States,0.233,238
 2026-10-01,United States,0.311,340
 2026-11-01,United States,0.271,264
-2026-12-01,United States,0.248,68
+2026-12-01,United States,0.255,80
 2017-01-01,Venezuela,0.49,25
 2017-02-01,Venezuela,0.58,32
 2017-03-01,Venezuela,1.138,75
@@ -10918,7 +10918,7 @@ month,country,share,reports
 2026-09-01,Vietnam,0.294,4
 2026-10-01,Vietnam,0.5,7
 2026-11-01,Vietnam,0.33,5
-2026-12-01,Vietnam,0.273,1
+2026-12-01,Vietnam,0.24,1
 2017-01-01,West Bank,0.064,1
 2017-02-01,West Bank,0.175,3
 2017-03-01,West Bank,0.715,11
