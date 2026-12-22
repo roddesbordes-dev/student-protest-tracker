@@ -1,5 +1,4 @@
 day,country,share,reports,reports_day
-2026-06-24,United Arab Emirates,0.0,0,0
 2026-06-25,United Arab Emirates,0.0,0,0
 2026-06-26,United Arab Emirates,0.0,0,0
 2026-06-27,United Arab Emirates,0.0,0,0
@@ -179,7 +178,7 @@ day,country,share,reports,reports_day
 2026-12-18,United Arab Emirates,0.0,0,0
 2026-12-19,United Arab Emirates,0.0,0,0
 2026-12-20,United Arab Emirates,0.0,0,0
-2026-06-24,Afghanistan,0.0,0,0
+2026-12-21,United Arab Emirates,0.0,0,0
 2026-06-25,Afghanistan,0.0,0,0
 2026-06-26,Afghanistan,0.0,0,0
 2026-06-27,Afghanistan,0.0,0,0
@@ -359,7 +358,7 @@ day,country,share,reports,reports_day
 2026-12-18,Afghanistan,0.0,0,0
 2026-12-19,Afghanistan,0.0,0,0
 2026-12-20,Afghanistan,0.0,0,0
-2026-06-24,Algeria,0.0,0,0
+2026-12-21,Afghanistan,0.0,0,0
 2026-06-25,Algeria,0.0,0,0
 2026-06-26,Algeria,0.0,0,0
 2026-06-27,Algeria,0.0,0,0
@@ -539,7 +538,7 @@ day,country,share,reports,reports_day
 2026-12-18,Algeria,0.903,1,0
 2026-12-19,Algeria,0.0,0,0
 2026-12-20,Algeria,0.0,0,0
-2026-06-24,Azerbaijan,0.0,0,0
+2026-12-21,Algeria,0.0,0,0
 2026-06-25,Azerbaijan,0.0,0,0
 2026-06-26,Azerbaijan,0.0,0,0
 2026-06-27,Azerbaijan,0.0,0,0
@@ -719,7 +718,7 @@ day,country,share,reports,reports_day
 2026-12-18,Azerbaijan,0.0,0,0
 2026-12-19,Azerbaijan,0.0,0,0
 2026-12-20,Azerbaijan,0.0,0,0
-2026-06-24,Albania,0.899,3,1
+2026-12-21,Azerbaijan,0.0,0,0
 2026-06-25,Albania,0.93,3,0
 2026-06-26,Albania,0.318,1,0
 2026-06-27,Albania,0.321,1,0
@@ -899,7 +898,7 @@ day,country,share,reports,reports_day
 2026-12-18,Albania,2.009,7,2
 2026-12-19,Albania,2.262,8,1
 2026-12-20,Albania,2.2,8,0
-2026-06-24,Argentina,0.0,0,0
+2026-12-21,Albania,1.902,7,0
 2026-06-25,Argentina,0.0,0,0
 2026-06-26,Argentina,0.0,0,0
 2026-06-27,Argentina,0.0,0,0
@@ -1079,7 +1078,7 @@ day,country,share,reports,reports_day
 2026-12-18,Argentina,0.126,1,0
 2026-12-19,Argentina,0.129,1,0
 2026-12-20,Argentina,0.131,1,0
-2026-06-24,Australia,0.058,1,0
+2026-12-21,Argentina,0.132,1,0
 2026-06-25,Australia,0.0,0,0
 2026-06-26,Australia,0.0,0,0
 2026-06-27,Australia,0.0,0,0
@@ -1253,13 +1252,13 @@ day,country,share,reports,reports_day
 2026-12-12,Australia,0.298,5,1
 2026-12-13,Australia,0.308,5,0
 2026-12-14,Australia,0.308,5,0
-2026-12-15,Australia,0.322,5,0
-2026-12-16,Australia,0.321,5,0
+2026-12-15,Australia,0.321,5,0
+2026-12-16,Australia,0.32,5,0
 2026-12-17,Australia,0.065,1,0
 2026-12-18,Australia,0.062,1,0
 2026-12-19,Australia,0.0,0,0
 2026-12-20,Australia,0.0,0,0
-2026-06-24,Austria,0.0,0,0
+2026-12-21,Australia,0.0,0,0
 2026-06-25,Austria,0.0,0,0
 2026-06-26,Austria,0.0,0,0
 2026-06-27,Austria,0.0,0,0
@@ -1439,7 +1438,7 @@ day,country,share,reports,reports_day
 2026-12-18,Austria,0.0,0,0
 2026-12-19,Austria,0.0,0,0
 2026-12-20,Austria,0.0,0,0
-2026-06-24,Belgium,0.0,0,0
+2026-12-21,Austria,0.0,0,0
 2026-06-25,Belgium,0.0,0,0
 2026-06-26,Belgium,0.0,0,0
 2026-06-27,Belgium,0.0,0,0
@@ -1589,8 +1588,8 @@ day,country,share,reports,reports_day
 2026-11-18,Belgium,0.654,4,3
 2026-11-19,Belgium,0.642,4,0
 2026-11-20,Belgium,0.611,4,0
-2026-11-21,Belgium,0.592,4,0
-2026-11-22,Belgium,0.571,4,0
+2026-11-21,Belgium,0.591,4,0
+2026-11-22,Belgium,0.57,4,0
 2026-11-23,Belgium,0.582,4,1
 2026-11-24,Belgium,0.612,4,0
 2026-11-25,Belgium,0.152,1,0
@@ -1619,7 +1618,7 @@ day,country,share,reports,reports_day
 2026-12-18,Belgium,0.238,2,0
 2026-12-19,Belgium,0.127,1,0
 2026-12-20,Belgium,0.0,0,0
-2026-06-24,Bangladesh,0.984,5,0
+2026-12-21,Belgium,0.0,0,0
 2026-06-25,Bangladesh,0.918,5,2
 2026-06-26,Bangladesh,0.875,5,0
 2026-06-27,Bangladesh,0.366,2,0
@@ -1798,8 +1797,8 @@ day,country,share,reports,reports_day
 2026-12-17,Bangladesh,0.514,3,0
 2026-12-18,Bangladesh,0.494,3,0
 2026-12-19,Bangladesh,0.652,4,1
-2026-12-20,Bangladesh,0.494,3,0
-2026-06-24,Bosnia and Herzegovina,0.0,0,0
+2026-12-20,Bangladesh,0.493,3,0
+2026-12-21,Bangladesh,0.165,1,0
 2026-06-25,Bosnia and Herzegovina,0.0,0,0
 2026-06-26,Bosnia and Herzegovina,0.0,0,0
 2026-06-27,Bosnia and Herzegovina,0.0,0,0
@@ -1979,7 +1978,7 @@ day,country,share,reports,reports_day
 2026-12-18,Bosnia and Herzegovina,0.0,0,0
 2026-12-19,Bosnia and Herzegovina,0.0,0,0
 2026-12-20,Bosnia and Herzegovina,0.0,0,0
-2026-06-24,Myanmar,0.0,0,0
+2026-12-21,Bosnia and Herzegovina,0.0,0,0
 2026-06-25,Myanmar,0.0,0,0
 2026-06-26,Myanmar,0.0,0,0
 2026-06-27,Myanmar,0.0,0,0
@@ -2159,7 +2158,7 @@ day,country,share,reports,reports_day
 2026-12-18,Myanmar,0.0,0,0
 2026-12-19,Myanmar,0.0,0,0
 2026-12-20,Myanmar,0.0,0,0
-2026-06-24,Benin,0.0,0,0
+2026-12-21,Myanmar,0.0,0,0
 2026-06-25,Benin,0.0,0,0
 2026-06-26,Benin,0.0,0,0
 2026-06-27,Benin,0.0,0,0
@@ -2339,7 +2338,7 @@ day,country,share,reports,reports_day
 2026-12-18,Benin,0.0,0,0
 2026-12-19,Benin,0.0,0,0
 2026-12-20,Benin,0.0,0,0
-2026-06-24,Brazil,0.385,4,1
+2026-12-21,Benin,0.0,0,0
 2026-06-25,Brazil,0.195,2,0
 2026-06-26,Brazil,0.49,5,3
 2026-06-27,Brazil,0.591,6,1
@@ -2519,7 +2518,7 @@ day,country,share,reports,reports_day
 2026-12-18,Brazil,0.358,5,1
 2026-12-19,Brazil,0.144,2,0
 2026-12-20,Brazil,0.143,2,0
-2026-06-24,Bulgaria,0.0,0,0
+2026-12-21,Brazil,0.148,2,0
 2026-06-25,Bulgaria,0.0,0,0
 2026-06-26,Bulgaria,0.0,0,0
 2026-06-27,Bulgaria,0.0,0,0
@@ -2699,7 +2698,7 @@ day,country,share,reports,reports_day
 2026-12-18,Bulgaria,0.0,0,0
 2026-12-19,Bulgaria,0.0,0,0
 2026-12-20,Bulgaria,0.0,0,0
-2026-06-24,Canada,0.048,1,0
+2026-12-21,Bulgaria,0.0,0,0
 2026-06-25,Canada,0.048,1,0
 2026-06-26,Canada,0.0,0,0
 2026-06-27,Canada,0.0,0,0
@@ -2872,14 +2871,14 @@ day,country,share,reports,reports_day
 2026-12-11,Canada,0.224,5,0
 2026-12-12,Canada,0.26,6,1
 2026-12-13,Canada,0.207,5,0
-2026-12-14,Canada,0.246,6,1
+2026-12-14,Canada,0.245,6,1
 2026-12-15,Canada,0.25,6,0
 2026-12-16,Canada,0.213,5,0
 2026-12-17,Canada,0.132,3,1
 2026-12-18,Canada,0.135,3,0
 2026-12-19,Canada,0.095,2,0
-2026-12-20,Canada,0.151,3,1
-2026-06-24,Sri Lanka,2.854,6,0
+2026-12-20,Canada,0.15,3,1
+2026-12-21,Canada,0.104,2,0
 2026-06-25,Sri Lanka,2.876,6,0
 2026-06-26,Sri Lanka,2.903,6,0
 2026-06-27,Sri Lanka,2.795,6,0
@@ -3029,13 +3028,13 @@ day,country,share,reports,reports_day
 2026-11-18,Sri Lanka,1.877,4,4
 2026-11-19,Sri Lanka,1.819,4,0
 2026-11-20,Sri Lanka,1.668,4,0
-2026-11-21,Sri Lanka,1.631,4,0
-2026-11-22,Sri Lanka,1.674,4,0
-2026-11-23,Sri Lanka,1.911,5,1
-2026-11-24,Sri Lanka,2.045,5,0
-2026-11-25,Sri Lanka,0.802,2,1
-2026-11-26,Sri Lanka,0.75,2,0
-2026-11-27,Sri Lanka,0.755,2,0
+2026-11-21,Sri Lanka,1.625,4,0
+2026-11-22,Sri Lanka,1.669,4,0
+2026-11-23,Sri Lanka,1.905,5,1
+2026-11-24,Sri Lanka,2.038,5,0
+2026-11-25,Sri Lanka,0.8,2,1
+2026-11-26,Sri Lanka,0.747,2,0
+2026-11-27,Sri Lanka,0.753,2,0
 2026-11-28,Sri Lanka,0.744,2,0
 2026-11-29,Sri Lanka,0.731,2,0
 2026-11-30,Sri Lanka,0.375,1,0
@@ -3054,12 +3053,12 @@ day,country,share,reports,reports_day
 2026-12-13,Sri Lanka,0.0,0,0
 2026-12-14,Sri Lanka,0.0,0,0
 2026-12-15,Sri Lanka,0.0,0,0
-2026-12-16,Sri Lanka,0.34,1,1
+2026-12-16,Sri Lanka,0.339,1,1
 2026-12-17,Sri Lanka,0.336,1,0
-2026-12-18,Sri Lanka,0.337,1,0
-2026-12-19,Sri Lanka,0.33,1,0
-2026-12-20,Sri Lanka,0.34,1,0
-2026-06-24,China,0.0,0,0
+2026-12-18,Sri Lanka,0.336,1,0
+2026-12-19,Sri Lanka,0.329,1,0
+2026-12-20,Sri Lanka,0.339,1,0
+2026-12-21,Sri Lanka,0.343,1,0
 2026-06-25,China,0.049,1,1
 2026-06-26,China,0.047,1,0
 2026-06-27,China,0.046,1,0
@@ -3237,9 +3236,9 @@ day,country,share,reports,reports_day
 2026-12-16,China,0.134,4,1
 2026-12-17,China,0.131,4,0
 2026-12-18,China,0.065,2,0
-2026-12-19,China,0.066,2,0
+2026-12-19,China,0.065,2,0
 2026-12-20,China,0.034,1,0
-2026-06-24,Chile,0.676,1,0
+2026-12-21,China,0.035,1,0
 2026-06-25,Chile,0.664,1,0
 2026-06-26,Chile,0.0,0,0
 2026-06-27,Chile,0.0,0,0
@@ -3419,7 +3418,7 @@ day,country,share,reports,reports_day
 2026-12-18,Chile,0.0,0,0
 2026-12-19,Chile,0.0,0,0
 2026-12-20,Chile,0.0,0,0
-2026-06-24,Colombia,0.291,3,2
+2026-12-21,Chile,0.0,0,0
 2026-06-25,Colombia,0.285,3,0
 2026-06-26,Colombia,0.29,3,0
 2026-06-27,Colombia,0.288,3,0
@@ -3599,7 +3598,7 @@ day,country,share,reports,reports_day
 2026-12-18,Colombia,0.0,0,0
 2026-12-19,Colombia,0.0,0,0
 2026-12-20,Colombia,0.0,0,0
-2026-06-24,Cuba,0.422,2,0
+2026-12-21,Colombia,0.0,0,0
 2026-06-25,Cuba,0.645,3,1
 2026-06-26,Cuba,0.666,3,0
 2026-06-27,Cuba,0.699,3,0
@@ -3751,9 +3750,9 @@ day,country,share,reports,reports_day
 2026-11-20,Cuba,0.362,1,1
 2026-11-21,Cuba,0.383,1,0
 2026-11-22,Cuba,0.384,1,0
-2026-11-23,Cuba,0.386,1,0
+2026-11-23,Cuba,0.385,1,0
 2026-11-24,Cuba,0.365,1,0
-2026-11-25,Cuba,0.335,1,0
+2026-11-25,Cuba,0.334,1,0
 2026-11-26,Cuba,0.328,1,0
 2026-11-27,Cuba,0.0,0,0
 2026-11-28,Cuba,0.0,0,0
@@ -3779,7 +3778,7 @@ day,country,share,reports,reports_day
 2026-12-18,Cuba,0.142,1,1
 2026-12-19,Cuba,0.131,1,0
 2026-12-20,Cuba,0.124,1,0
-2026-06-24,Cyprus,0.0,0,0
+2026-12-21,Cuba,0.117,1,0
 2026-06-25,Cyprus,0.0,0,0
 2026-06-26,Cyprus,0.0,0,0
 2026-06-27,Cyprus,0.0,0,0
@@ -3959,7 +3958,7 @@ day,country,share,reports,reports_day
 2026-12-18,Cyprus,0.906,2,2
 2026-12-19,Cyprus,0.924,2,0
 2026-12-20,Cyprus,1.374,3,1
-2026-06-24,Denmark,0.0,0,0
+2026-12-21,Cyprus,1.311,3,0
 2026-06-25,Denmark,0.0,0,0
 2026-06-26,Denmark,0.0,0,0
 2026-06-27,Denmark,0.0,0,0
@@ -4139,7 +4138,7 @@ day,country,share,reports,reports_day
 2026-12-18,Denmark,0.0,0,0
 2026-12-19,Denmark,0.0,0,0
 2026-12-20,Denmark,0.0,0,0
-2026-06-24,Ecuador,0.0,0,0
+2026-12-21,Denmark,0.0,0,0
 2026-06-25,Ecuador,0.0,0,0
 2026-06-26,Ecuador,0.0,0,0
 2026-06-27,Ecuador,0.0,0,0
@@ -4319,7 +4318,7 @@ day,country,share,reports,reports_day
 2026-12-18,Ecuador,0.0,0,0
 2026-12-19,Ecuador,0.0,0,0
 2026-12-20,Ecuador,0.0,0,0
-2026-06-24,Egypt,0.0,0,0
+2026-12-21,Ecuador,0.0,0,0
 2026-06-25,Egypt,0.0,0,0
 2026-06-26,Egypt,0.0,0,0
 2026-06-27,Egypt,0.0,0,0
@@ -4499,7 +4498,7 @@ day,country,share,reports,reports_day
 2026-12-18,Egypt,0.0,0,0
 2026-12-19,Egypt,0.0,0,0
 2026-12-20,Egypt,0.0,0,0
-2026-06-24,Ireland,0.281,2,0
+2026-12-21,Egypt,0.0,0,0
 2026-06-25,Ireland,0.289,2,0
 2026-06-26,Ireland,0.438,3,1
 2026-06-27,Ireland,0.44,3,0
@@ -4654,8 +4653,8 @@ day,country,share,reports,reports_day
 2026-11-23,Ireland,0.123,1,0
 2026-11-24,Ireland,0.0,0,0
 2026-11-25,Ireland,0.129,1,1
-2026-11-26,Ireland,0.403,3,2
-2026-11-27,Ireland,0.406,3,0
+2026-11-26,Ireland,0.402,3,2
+2026-11-27,Ireland,0.405,3,0
 2026-11-28,Ireland,0.41,3,0
 2026-11-29,Ireland,0.419,3,0
 2026-11-30,Ireland,0.431,3,0
@@ -4673,13 +4672,13 @@ day,country,share,reports,reports_day
 2026-12-12,Ireland,0.139,1,0
 2026-12-13,Ireland,0.134,1,0
 2026-12-14,Ireland,0.266,2,1
-2026-12-15,Ireland,0.131,1,0
+2026-12-15,Ireland,0.13,1,0
 2026-12-16,Ireland,0.13,1,0
 2026-12-17,Ireland,0.128,1,0
 2026-12-18,Ireland,0.129,1,0
 2026-12-19,Ireland,0.131,1,0
 2026-12-20,Ireland,0.137,1,0
-2026-06-24,Czechia,0.0,0,0
+2026-12-21,Ireland,0.0,0,0
 2026-06-25,Czechia,0.0,0,0
 2026-06-26,Czechia,0.0,0,0
 2026-06-27,Czechia,0.0,0,0
@@ -4859,7 +4858,7 @@ day,country,share,reports,reports_day
 2026-12-18,Czechia,0.0,0,0
 2026-12-19,Czechia,0.0,0,0
 2026-12-20,Czechia,0.0,0,0
-2026-06-24,Finland,0.0,0,0
+2026-12-21,Czechia,0.0,0,0
 2026-06-25,Finland,0.0,0,0
 2026-06-26,Finland,0.0,0,0
 2026-06-27,Finland,0.0,0,0
@@ -5039,7 +5038,7 @@ day,country,share,reports,reports_day
 2026-12-18,Finland,0.0,0,0
 2026-12-19,Finland,0.0,0,0
 2026-12-20,Finland,0.0,0,0
-2026-06-24,France,0.154,3,1
+2026-12-21,Finland,0.0,0,0
 2026-06-25,France,0.114,2,0
 2026-06-26,France,0.059,1,0
 2026-06-27,France,0.059,1,0
@@ -5189,9 +5188,9 @@ day,country,share,reports,reports_day
 2026-11-18,France,2.131,42,7
 2026-11-19,France,2.092,40,3
 2026-11-20,France,2.14,42,7
-2026-11-21,France,2.133,42,6
-2026-11-22,France,1.804,35,2
-2026-11-23,France,1.7,32,2
+2026-11-21,France,2.132,42,6
+2026-11-22,France,1.803,35,2
+2026-11-23,France,1.699,32,2
 2026-11-24,France,1.612,29,2
 2026-11-25,France,1.287,23,1
 2026-11-26,France,1.254,23,3
@@ -5212,14 +5211,14 @@ day,country,share,reports,reports_day
 2026-12-11,France,1.055,20,2
 2026-12-12,France,0.99,18,0
 2026-12-13,France,0.957,17,0
-2026-12-14,France,1.034,18,4
+2026-12-14,France,1.033,18,4
 2026-12-15,France,0.754,13,2
-2026-12-16,France,0.638,11,2
-2026-12-17,France,0.591,10,0
-2026-12-18,France,0.713,12,4
-2026-12-19,France,1.083,19,7
-2026-12-20,France,1.312,24,5
-2026-06-24,Georgia,0.0,0,0
+2026-12-16,France,0.637,11,2
+2026-12-17,France,0.59,10,0
+2026-12-18,France,0.712,12,4
+2026-12-19,France,1.082,19,7
+2026-12-20,France,1.31,24,5
+2026-12-21,France,1.074,20,0
 2026-06-25,Georgia,0.0,0,0
 2026-06-26,Georgia,0.0,0,0
 2026-06-27,Georgia,0.0,0,0
@@ -5399,7 +5398,7 @@ day,country,share,reports,reports_day
 2026-12-18,Georgia,0.0,0,0
 2026-12-19,Georgia,0.0,0,0
 2026-12-20,Georgia,0.0,0,0
-2026-06-24,Ghana,0.304,1,0
+2026-12-21,Georgia,0.0,0,0
 2026-06-25,Ghana,0.304,1,0
 2026-06-26,Ghana,0.312,1,0
 2026-06-27,Ghana,0.323,1,0
@@ -5575,11 +5574,11 @@ day,country,share,reports,reports_day
 2026-12-14,Ghana,0.157,1,1
 2026-12-15,Ghana,0.303,2,1
 2026-12-16,Ghana,0.301,2,0
-2026-12-17,Ghana,0.305,2,0
+2026-12-17,Ghana,0.304,2,0
 2026-12-18,Ghana,0.289,2,0
-2026-12-19,Ghana,0.284,2,0
+2026-12-19,Ghana,0.283,2,0
 2026-12-20,Ghana,0.279,2,0
-2026-06-24,Germany,0.333,5,1
+2026-12-21,Ghana,0.139,1,0
 2026-06-25,Germany,0.202,3,1
 2026-06-26,Germany,0.205,3,0
 2026-06-27,Germany,0.205,3,0
@@ -5759,7 +5758,7 @@ day,country,share,reports,reports_day
 2026-12-18,Germany,0.259,4,3
 2026-12-19,Germany,0.253,4,0
 2026-12-20,Germany,0.256,4,0
-2026-06-24,Greece,0.428,4,0
+2026-12-21,Germany,0.195,3,0
 2026-06-25,Greece,0.435,4,1
 2026-06-26,Greece,0.441,4,1
 2026-06-27,Greece,0.443,4,0
@@ -5939,7 +5938,7 @@ day,country,share,reports,reports_day
 2026-12-18,Greece,0.341,3,1
 2026-12-19,Greece,0.462,4,1
 2026-12-20,Greece,0.47,4,0
-2026-06-24,Gaza,0.0,0,0
+2026-12-21,Greece,0.473,4,0
 2026-06-25,Gaza,0.0,0,0
 2026-06-26,Gaza,0.0,0,0
 2026-06-27,Gaza,0.0,0,0
@@ -6119,7 +6118,7 @@ day,country,share,reports,reports_day
 2026-12-18,Gaza,0.0,0,0
 2026-12-19,Gaza,0.0,0,0
 2026-12-20,Gaza,0.0,0,0
-2026-06-24,Haiti,1.645,2,0
+2026-12-21,Gaza,0.0,0,0
 2026-06-25,Haiti,1.273,2,0
 2026-06-26,Haiti,0.925,2,0
 2026-06-27,Haiti,0.0,0,0
@@ -6299,7 +6298,7 @@ day,country,share,reports,reports_day
 2026-12-18,Haiti,0.0,0,0
 2026-12-19,Haiti,0.0,0,0
 2026-12-20,Haiti,0.0,0,0
-2026-06-24,Hong Kong,0.0,0,0
+2026-12-21,Haiti,0.0,0,0
 2026-06-25,Hong Kong,0.0,0,0
 2026-06-26,Hong Kong,0.0,0,0
 2026-06-27,Hong Kong,0.0,0,0
@@ -6479,7 +6478,7 @@ day,country,share,reports,reports_day
 2026-12-18,Hong Kong,0.0,0,0
 2026-12-19,Hong Kong,0.0,0,0
 2026-12-20,Hong Kong,0.0,0,0
-2026-06-24,Croatia,0.0,0,0
+2026-12-21,Hong Kong,0.0,0,0
 2026-06-25,Croatia,0.0,0,0
 2026-06-26,Croatia,0.0,0,0
 2026-06-27,Croatia,0.0,0,0
@@ -6659,7 +6658,7 @@ day,country,share,reports,reports_day
 2026-12-18,Croatia,0.664,2,0
 2026-12-19,Croatia,0.329,1,0
 2026-12-20,Croatia,0.0,0,0
-2026-06-24,Hungary,0.67,2,0
+2026-12-21,Croatia,0.0,0,0
 2026-06-25,Hungary,0.686,2,0
 2026-06-26,Hungary,0.721,2,0
 2026-06-27,Hungary,0.0,0,0
@@ -6836,10 +6835,10 @@ day,country,share,reports,reports_day
 2026-12-15,Hungary,0.0,0,0
 2026-12-16,Hungary,0.0,0,0
 2026-12-17,Hungary,0.0,0,0
-2026-12-18,Hungary,0.419,1,1
+2026-12-18,Hungary,0.418,1,1
 2026-12-19,Hungary,0.449,1,0
 2026-12-20,Hungary,0.444,1,0
-2026-06-24,Indonesia,4.224,52,6
+2026-12-21,Hungary,0.894,2,1
 2026-06-25,Indonesia,3.5,43,2
 2026-06-26,Indonesia,2.206,27,3
 2026-06-27,Indonesia,2.085,25,3
@@ -7019,7 +7018,7 @@ day,country,share,reports,reports_day
 2026-12-18,Indonesia,0.123,1,0
 2026-12-19,Indonesia,0.0,0,0
 2026-12-20,Indonesia,0.0,0,0
-2026-06-24,India,0.642,30,4
+2026-12-21,Indonesia,0.0,0,0
 2026-06-25,India,0.745,34,6
 2026-06-26,India,0.762,34,1
 2026-06-27,India,0.792,35,3
@@ -7194,12 +7193,12 @@ day,country,share,reports,reports_day
 2026-12-13,India,0.567,30,1
 2026-12-14,India,0.5,27,7
 2026-12-15,India,0.48,26,2
-2026-12-16,India,0.511,28,3
+2026-12-16,India,0.51,28,3
 2026-12-17,India,0.604,33,9
 2026-12-18,India,0.537,29,4
 2026-12-19,India,0.503,27,1
 2026-12-20,India,0.511,27,1
-2026-06-24,Iran,0.094,5,0
+2026-12-21,India,0.394,20,0
 2026-06-25,Iran,0.081,4,0
 2026-06-26,Iran,0.043,2,0
 2026-06-27,Iran,0.0,0,0
@@ -7349,7 +7348,7 @@ day,country,share,reports,reports_day
 2026-11-18,Iran,0.037,1,0
 2026-11-19,Iran,0.037,1,0
 2026-11-20,Iran,0.037,1,0
-2026-11-21,Iran,0.037,1,0
+2026-11-21,Iran,0.036,1,0
 2026-11-22,Iran,0.037,1,0
 2026-11-23,Iran,0.0,0,0
 2026-11-24,Iran,0.0,0,0
@@ -7373,13 +7372,13 @@ day,country,share,reports,reports_day
 2026-12-12,Iran,0.407,8,1
 2026-12-13,Iran,0.476,9,1
 2026-12-14,Iran,0.435,8,0
-2026-12-15,Iran,0.399,7,0
-2026-12-16,Iran,0.481,8,3
-2026-12-17,Iran,0.695,11,3
-2026-12-18,Iran,0.522,8,0
-2026-12-19,Iran,0.452,7,0
-2026-12-20,Iran,0.383,6,0
-2026-06-24,Israel,0.274,12,2
+2026-12-15,Iran,0.398,7,0
+2026-12-16,Iran,0.48,8,3
+2026-12-17,Iran,0.694,11,3
+2026-12-18,Iran,0.521,8,0
+2026-12-19,Iran,0.451,7,0
+2026-12-20,Iran,0.382,6,0
+2026-12-21,Iran,0.45,7,1
 2026-06-25,Israel,0.284,12,2
 2026-06-26,Israel,0.302,12,0
 2026-06-27,Israel,0.284,11,1
@@ -7531,11 +7530,11 @@ day,country,share,reports,reports_day
 2026-11-20,Israel,0.508,17,1
 2026-11-21,Israel,0.599,20,3
 2026-11-22,Israel,0.6,20,0
-2026-11-23,Israel,0.689,23,4
+2026-11-23,Israel,0.688,23,4
 2026-11-24,Israel,0.708,24,8
 2026-11-25,Israel,0.81,27,7
 2026-11-26,Israel,0.729,24,1
-2026-11-27,Israel,0.703,23,0
+2026-11-27,Israel,0.702,23,0
 2026-11-28,Israel,0.632,21,1
 2026-11-29,Israel,0.604,21,0
 2026-11-30,Israel,0.493,18,1
@@ -7556,10 +7555,10 @@ day,country,share,reports,reports_day
 2026-12-15,Israel,0.169,8,0
 2026-12-16,Israel,0.167,8,0
 2026-12-17,Israel,0.169,8,1
-2026-12-18,Israel,0.226,10,4
+2026-12-18,Israel,0.225,10,4
 2026-12-19,Israel,0.224,10,0
 2026-12-20,Israel,0.244,11,1
-2026-06-24,Italy,0.373,8,2
+2026-12-21,Israel,0.156,7,1
 2026-06-25,Italy,0.411,9,3
 2026-06-26,Italy,0.476,10,1
 2026-06-27,Italy,0.506,10,0
@@ -7709,13 +7708,13 @@ day,country,share,reports,reports_day
 2026-11-18,Italy,0.993,19,2
 2026-11-19,Italy,0.811,15,0
 2026-11-20,Italy,2.278,42,29
-2026-11-21,Italy,2.607,49,10
-2026-11-22,Italy,2.525,49,1
-2026-11-23,Italy,2.337,46,3
-2026-11-24,Italy,2.628,52,7
-2026-11-25,Italy,2.588,51,1
-2026-11-26,Italy,2.521,51,0
-2026-11-27,Italy,1.101,23,1
+2026-11-21,Italy,2.605,49,10
+2026-11-22,Italy,2.523,49,1
+2026-11-23,Italy,2.336,46,3
+2026-11-24,Italy,2.627,52,7
+2026-11-25,Italy,2.586,51,1
+2026-11-26,Italy,2.52,51,0
+2026-11-27,Italy,1.1,23,1
 2026-11-28,Italy,0.67,14,1
 2026-11-29,Italy,0.68,14,1
 2026-11-30,Italy,0.722,15,4
@@ -7732,14 +7731,14 @@ day,country,share,reports,reports_day
 2026-12-11,Italy,0.399,7,0
 2026-12-12,Italy,0.4,7,1
 2026-12-13,Italy,0.637,11,4
-2026-12-14,Italy,0.58,10,0
+2026-12-14,Italy,0.579,10,0
 2026-12-15,Italy,0.394,7,0
 2026-12-16,Italy,0.39,7,2
-2026-12-17,Italy,0.553,10,3
+2026-12-17,Italy,0.552,10,3
 2026-12-18,Italy,0.552,10,0
 2026-12-19,Italy,0.554,10,1
 2026-12-20,Italy,0.393,7,1
-2026-06-24,Iraq,0.0,0,0
+2026-12-21,Italy,0.4,7,0
 2026-06-25,Iraq,0.0,0,0
 2026-06-26,Iraq,0.0,0,0
 2026-06-27,Iraq,0.0,0,0
@@ -7889,12 +7888,12 @@ day,country,share,reports,reports_day
 2026-11-18,Iraq,2.05,8,0
 2026-11-19,Iraq,1.603,6,0
 2026-11-20,Iraq,1.953,8,2
-2026-11-21,Iraq,1.993,8,0
-2026-11-22,Iraq,1.53,6,0
-2026-11-23,Iraq,1.017,4,0
-2026-11-24,Iraq,0.496,2,0
-2026-11-25,Iraq,0.757,3,1
-2026-11-26,Iraq,0.724,3,0
+2026-11-21,Iraq,1.99,8,0
+2026-11-22,Iraq,1.527,6,0
+2026-11-23,Iraq,1.016,4,0
+2026-11-24,Iraq,0.495,2,0
+2026-11-25,Iraq,0.755,3,1
+2026-11-26,Iraq,0.723,3,0
 2026-11-27,Iraq,0.241,1,0
 2026-11-28,Iraq,0.231,1,0
 2026-11-29,Iraq,0.216,1,0
@@ -7914,12 +7913,12 @@ day,country,share,reports,reports_day
 2026-12-13,Iraq,0.271,1,0
 2026-12-14,Iraq,0.282,1,0
 2026-12-15,Iraq,0.279,1,0
-2026-12-16,Iraq,0.292,1,0
+2026-12-16,Iraq,0.291,1,0
 2026-12-17,Iraq,0.0,0,0
 2026-12-18,Iraq,0.0,0,0
 2026-12-19,Iraq,0.0,0,0
 2026-12-20,Iraq,0.0,0,0
-2026-06-24,Japan,0.281,2,0
+2026-12-21,Iraq,0.0,0,0
 2026-06-25,Japan,0.417,3,1
 2026-06-26,Japan,0.546,4,1
 2026-06-27,Japan,0.549,4,0
@@ -8099,7 +8098,7 @@ day,country,share,reports,reports_day
 2026-12-18,Japan,0.0,0,0
 2026-12-19,Japan,0.0,0,0
 2026-12-20,Japan,0.0,0,0
-2026-06-24,Jamaica,0.89,1,0
+2026-12-21,Japan,0.0,0,0
 2026-06-25,Jamaica,0.872,1,0
 2026-06-26,Jamaica,0.954,1,0
 2026-06-27,Jamaica,0.971,1,0
@@ -8279,7 +8278,7 @@ day,country,share,reports,reports_day
 2026-12-18,Jamaica,0.0,0,0
 2026-12-19,Jamaica,0.0,0,0
 2026-12-20,Jamaica,0.0,0,0
-2026-06-24,Jordan,0.0,0,0
+2026-12-21,Jamaica,0.0,0,0
 2026-06-25,Jordan,0.0,0,0
 2026-06-26,Jordan,0.0,0,0
 2026-06-27,Jordan,0.0,0,0
@@ -8459,7 +8458,7 @@ day,country,share,reports,reports_day
 2026-12-18,Jordan,0.0,0,0
 2026-12-19,Jordan,0.0,0,0
 2026-12-20,Jordan,0.407,1,1
-2026-06-24,Kenya,0.53,2,0
+2026-12-21,Jordan,0.413,1,0
 2026-06-25,Kenya,0.479,2,0
 2026-06-26,Kenya,0.455,2,0
 2026-06-27,Kenya,0.438,2,0
@@ -8613,7 +8612,7 @@ day,country,share,reports,reports_day
 2026-11-22,Kenya,0.21,1,1
 2026-11-23,Kenya,0.212,1,0
 2026-11-24,Kenya,0.214,1,0
-2026-11-25,Kenya,0.21,1,0
+2026-11-25,Kenya,0.209,1,0
 2026-11-26,Kenya,0.208,1,0
 2026-11-27,Kenya,0.19,1,0
 2026-11-28,Kenya,0.19,1,0
@@ -8639,7 +8638,7 @@ day,country,share,reports,reports_day
 2026-12-18,Kenya,0.0,0,0
 2026-12-19,Kenya,0.0,0,0
 2026-12-20,Kenya,0.0,0,0
-2026-06-24,South Korea,0.145,1,1
+2026-12-21,Kenya,0.0,0,0
 2026-06-25,South Korea,0.143,1,0
 2026-06-26,South Korea,0.136,1,0
 2026-06-27,South Korea,0.131,1,0
@@ -8795,7 +8794,7 @@ day,country,share,reports,reports_day
 2026-11-24,South Korea,0.0,0,0
 2026-11-25,South Korea,0.0,0,0
 2026-11-26,South Korea,0.0,0,0
-2026-11-27,South Korea,0.243,2,2
+2026-11-27,South Korea,0.242,2,2
 2026-11-28,South Korea,0.239,2,0
 2026-11-29,South Korea,0.244,2,0
 2026-11-30,South Korea,0.229,2,0
@@ -8813,13 +8812,13 @@ day,country,share,reports,reports_day
 2026-12-12,South Korea,0.0,0,0
 2026-12-13,South Korea,0.126,1,1
 2026-12-14,South Korea,0.246,2,1
-2026-12-15,South Korea,0.949,8,6
-2026-12-16,South Korea,0.917,8,0
-2026-12-17,South Korea,1.039,9,1
-2026-12-18,South Korea,1.101,10,1
+2026-12-15,South Korea,0.948,8,6
+2026-12-16,South Korea,0.916,8,0
+2026-12-17,South Korea,1.038,9,1
+2026-12-18,South Korea,1.1,10,1
 2026-12-19,South Korea,1.007,10,0
-2026-12-20,South Korea,0.986,10,1
-2026-06-24,Kosovo,0.0,0,0
+2026-12-20,South Korea,0.985,10,1
+2026-12-21,South Korea,0.868,9,0
 2026-06-25,Kosovo,0.0,0,0
 2026-06-26,Kosovo,0.0,0,0
 2026-06-27,Kosovo,0.0,0,0
@@ -8999,7 +8998,7 @@ day,country,share,reports,reports_day
 2026-12-18,Kosovo,0.0,0,0
 2026-12-19,Kosovo,0.0,0,0
 2026-12-20,Kosovo,0.0,0,0
-2026-06-24,Lebanon,0.0,0,0
+2026-12-21,Kosovo,0.0,0,0
 2026-06-25,Lebanon,0.0,0,0
 2026-06-26,Lebanon,0.0,0,0
 2026-06-27,Lebanon,0.0,0,0
@@ -9179,7 +9178,7 @@ day,country,share,reports,reports_day
 2026-12-18,Lebanon,0.0,0,0
 2026-12-19,Lebanon,0.0,0,0
 2026-12-20,Lebanon,0.0,0,0
-2026-06-24,Liberia,0.0,0,0
+2026-12-21,Lebanon,0.0,0,0
 2026-06-25,Liberia,0.0,0,0
 2026-06-26,Liberia,0.0,0,0
 2026-06-27,Liberia,0.0,0,0
@@ -9359,7 +9358,7 @@ day,country,share,reports,reports_day
 2026-12-18,Liberia,0.657,1,0
 2026-12-19,Liberia,0.638,1,0
 2026-12-20,Liberia,0.628,1,0
-2026-06-24,Slovakia,0.0,0,0
+2026-12-21,Liberia,0.637,1,0
 2026-06-25,Slovakia,0.0,0,0
 2026-06-26,Slovakia,0.0,0,0
 2026-06-27,Slovakia,0.0,0,0
@@ -9539,7 +9538,7 @@ day,country,share,reports,reports_day
 2026-12-18,Slovakia,0.0,0,0
 2026-12-19,Slovakia,0.0,0,0
 2026-12-20,Slovakia,0.0,0,0
-2026-06-24,North Macedonia,1.052,2,0
+2026-12-21,Slovakia,0.0,0,0
 2026-06-25,North Macedonia,0.551,1,0
 2026-06-26,North Macedonia,0.0,0,0
 2026-06-27,North Macedonia,0.0,0,0
@@ -9689,7 +9688,7 @@ day,country,share,reports,reports_day
 2026-11-18,North Macedonia,0.0,0,0
 2026-11-19,North Macedonia,0.583,1,1
 2026-11-20,North Macedonia,0.607,1,0
-2026-11-21,North Macedonia,0.599,1,0
+2026-11-21,North Macedonia,0.598,1,0
 2026-11-22,North Macedonia,0.571,1,0
 2026-11-23,North Macedonia,0.538,1,0
 2026-11-24,North Macedonia,0.571,1,0
@@ -9718,8 +9717,8 @@ day,country,share,reports,reports_day
 2026-12-17,North Macedonia,0.0,0,0
 2026-12-18,North Macedonia,0.612,1,1
 2026-12-19,North Macedonia,0.658,1,0
-2026-12-20,North Macedonia,0.701,1,0
-2026-06-24,Morocco,0.0,0,0
+2026-12-20,North Macedonia,0.7,1,0
+2026-12-21,North Macedonia,0.698,1,0
 2026-06-25,Morocco,0.0,0,0
 2026-06-26,Morocco,0.0,0,0
 2026-06-27,Morocco,0.417,1,1
@@ -9874,7 +9873,7 @@ day,country,share,reports,reports_day
 2026-11-23,Morocco,0.297,1,0
 2026-11-24,Morocco,0.31,1,0
 2026-11-25,Morocco,0.315,1,0
-2026-11-26,Morocco,0.328,1,0
+2026-11-26,Morocco,0.327,1,0
 2026-11-27,Morocco,0.348,1,0
 2026-11-28,Morocco,0.0,0,0
 2026-11-29,Morocco,0.0,0,0
@@ -9899,7 +9898,7 @@ day,country,share,reports,reports_day
 2026-12-18,Morocco,0.0,0,0
 2026-12-19,Morocco,0.0,0,0
 2026-12-20,Morocco,0.0,0,0
-2026-06-24,Mexico,0.427,6,2
+2026-12-21,Morocco,0.0,0,0
 2026-06-25,Mexico,0.364,5,0
 2026-06-26,Mexico,0.282,4,0
 2026-06-27,Mexico,0.275,4,0
@@ -10079,7 +10078,7 @@ day,country,share,reports,reports_day
 2026-12-18,Mexico,0.135,2,0
 2026-12-19,Mexico,0.138,2,0
 2026-12-20,Mexico,0.139,2,0
-2026-06-24,Malaysia,0.308,1,0
+2026-12-21,Mexico,0.145,2,0
 2026-06-25,Malaysia,0.307,1,0
 2026-06-26,Malaysia,0.309,1,0
 2026-06-27,Malaysia,0.316,1,0
@@ -10259,7 +10258,7 @@ day,country,share,reports,reports_day
 2026-12-18,Malaysia,0.0,0,0
 2026-12-19,Malaysia,0.0,0,0
 2026-12-20,Malaysia,0.0,0,0
-2026-06-24,Nigeria,0.133,3,1
+2026-12-21,Malaysia,0.0,0,0
 2026-06-25,Nigeria,0.254,6,3
 2026-06-26,Nigeria,0.362,9,3
 2026-06-27,Nigeria,0.351,9,0
@@ -10409,9 +10408,9 @@ day,country,share,reports,reports_day
 2026-11-18,Nigeria,0.566,14,5
 2026-11-19,Nigeria,0.671,17,3
 2026-11-20,Nigeria,0.788,20,3
-2026-11-21,Nigeria,0.797,20,0
-2026-11-22,Nigeria,0.633,16,1
-2026-11-23,Nigeria,0.591,15,0
+2026-11-21,Nigeria,0.796,20,0
+2026-11-22,Nigeria,0.632,16,1
+2026-11-23,Nigeria,0.59,15,0
 2026-11-24,Nigeria,0.475,12,0
 2026-11-25,Nigeria,0.273,7,0
 2026-11-26,Nigeria,0.156,4,0
@@ -10439,7 +10438,7 @@ day,country,share,reports,reports_day
 2026-12-18,Nigeria,0.131,3,0
 2026-12-19,Nigeria,0.174,4,1
 2026-12-20,Nigeria,0.174,4,0
-2026-06-24,Netherlands,0.0,0,0
+2026-12-21,Nigeria,0.179,4,0
 2026-06-25,Netherlands,0.0,0,0
 2026-06-26,Netherlands,0.0,0,0
 2026-06-27,Netherlands,0.0,0,0
@@ -10593,7 +10592,7 @@ day,country,share,reports,reports_day
 2026-11-22,Netherlands,1.795,9,0
 2026-11-23,Netherlands,1.811,9,0
 2026-11-24,Netherlands,1.82,9,0
-2026-11-25,Netherlands,1.431,7,0
+2026-11-25,Netherlands,1.43,7,0
 2026-11-26,Netherlands,1.476,7,0
 2026-11-27,Netherlands,0.437,2,1
 2026-11-28,Netherlands,0.218,1,0
@@ -10619,7 +10618,7 @@ day,country,share,reports,reports_day
 2026-12-18,Netherlands,0.0,0,0
 2026-12-19,Netherlands,0.0,0,0
 2026-12-20,Netherlands,0.0,0,0
-2026-06-24,Norway,0.0,0,0
+2026-12-21,Netherlands,0.0,0,0
 2026-06-25,Norway,0.0,0,0
 2026-06-26,Norway,0.0,0,0
 2026-06-27,Norway,0.0,0,0
@@ -10799,7 +10798,7 @@ day,country,share,reports,reports_day
 2026-12-18,Norway,0.0,0,0
 2026-12-19,Norway,0.0,0,0
 2026-12-20,Norway,0.0,0,0
-2026-06-24,Nepal,3.719,9,0
+2026-12-21,Norway,0.0,0,0
 2026-06-25,Nepal,4.399,10,1
 2026-06-26,Nepal,4.243,10,0
 2026-06-27,Nepal,4.168,10,0
@@ -10975,11 +10974,11 @@ day,country,share,reports,reports_day
 2026-12-14,Nepal,0.0,0,0
 2026-12-15,Nepal,0.0,0,0
 2026-12-16,Nepal,0.0,0,0
-2026-12-17,Nepal,0.663,2,2
-2026-12-18,Nepal,0.617,2,0
-2026-12-19,Nepal,0.572,2,0
-2026-12-20,Nepal,0.564,2,0
-2026-06-24,Nicaragua,2.331,1,0
+2026-12-17,Nepal,0.662,2,2
+2026-12-18,Nepal,0.616,2,0
+2026-12-19,Nepal,0.571,2,0
+2026-12-20,Nepal,0.563,2,0
+2026-12-21,Nepal,0.539,2,0
 2026-06-25,Nicaragua,0.0,0,0
 2026-06-26,Nicaragua,0.0,0,0
 2026-06-27,Nicaragua,0.0,0,0
@@ -11159,7 +11158,7 @@ day,country,share,reports,reports_day
 2026-12-18,Nicaragua,0.0,0,0
 2026-12-19,Nicaragua,0.0,0,0
 2026-12-20,Nicaragua,0.0,0,0
-2026-06-24,New Zealand,0.0,0,0
+2026-12-21,Nicaragua,0.0,0,0
 2026-06-25,New Zealand,0.0,0,0
 2026-06-26,New Zealand,0.0,0,0
 2026-06-27,New Zealand,0.0,0,0
@@ -11339,7 +11338,7 @@ day,country,share,reports,reports_day
 2026-12-18,New Zealand,0.0,0,0
 2026-12-19,New Zealand,0.0,0,0
 2026-12-20,New Zealand,0.0,0,0
-2026-06-24,Peru,0.0,0,0
+2026-12-21,New Zealand,0.0,0,0
 2026-06-25,Peru,0.0,0,0
 2026-06-26,Peru,0.0,0,0
 2026-06-27,Peru,0.0,0,0
@@ -11494,7 +11493,7 @@ day,country,share,reports,reports_day
 2026-11-23,Peru,0.0,0,0
 2026-11-24,Peru,0.0,0,0
 2026-11-25,Peru,0.0,0,0
-2026-11-26,Peru,0.351,1,1
+2026-11-26,Peru,0.35,1,1
 2026-11-27,Peru,0.379,1,0
 2026-11-28,Peru,0.361,1,0
 2026-11-29,Peru,0.723,2,1
@@ -11519,7 +11518,7 @@ day,country,share,reports,reports_day
 2026-12-18,Peru,0.0,0,0
 2026-12-19,Peru,0.343,1,1
 2026-12-20,Peru,0.343,1,0
-2026-06-24,Pakistan,0.0,0,0
+2026-12-21,Peru,0.345,1,0
 2026-06-25,Pakistan,0.0,0,0
 2026-06-26,Pakistan,0.0,0,0
 2026-06-27,Pakistan,0.0,0,0
@@ -11699,7 +11698,7 @@ day,country,share,reports,reports_day
 2026-12-18,Pakistan,0.076,1,0
 2026-12-19,Pakistan,0.0,0,0
 2026-12-20,Pakistan,0.0,0,0
-2026-06-24,Poland,0.0,0,0
+2026-12-21,Pakistan,0.0,0,0
 2026-06-25,Poland,0.0,0,0
 2026-06-26,Poland,0.0,0,0
 2026-06-27,Poland,0.0,0,0
@@ -11879,7 +11878,7 @@ day,country,share,reports,reports_day
 2026-12-18,Poland,0.136,1,1
 2026-12-19,Poland,0.14,1,0
 2026-12-20,Poland,0.144,1,0
-2026-06-24,Panama,0.0,0,0
+2026-12-21,Poland,0.146,1,0
 2026-06-25,Panama,0.0,0,0
 2026-06-26,Panama,0.0,0,0
 2026-06-27,Panama,0.0,0,0
@@ -12059,7 +12058,7 @@ day,country,share,reports,reports_day
 2026-12-18,Panama,0.0,0,0
 2026-12-19,Panama,0.0,0,0
 2026-12-20,Panama,0.0,0,0
-2026-06-24,Portugal,0.904,3,1
+2026-12-21,Panama,0.0,0,0
 2026-06-25,Portugal,0.636,2,0
 2026-06-26,Portugal,0.622,2,0
 2026-06-27,Portugal,0.626,2,0
@@ -12239,7 +12238,7 @@ day,country,share,reports,reports_day
 2026-12-18,Portugal,0.28,1,0
 2026-12-19,Portugal,0.277,1,0
 2026-12-20,Portugal,0.0,0,0
-2026-06-24,Qatar,0.183,1,0
+2026-12-21,Portugal,0.0,0,0
 2026-06-25,Qatar,0.0,0,0
 2026-06-26,Qatar,0.0,0,0
 2026-06-27,Qatar,0.0,0,0
@@ -12419,7 +12418,7 @@ day,country,share,reports,reports_day
 2026-12-18,Qatar,0.0,0,0
 2026-12-19,Qatar,0.0,0,0
 2026-12-20,Qatar,0.0,0,0
-2026-06-24,Serbia,0.445,1,0
+2026-12-21,Qatar,0.0,0,0
 2026-06-25,Serbia,1.362,3,2
 2026-06-26,Serbia,1.369,3,0
 2026-06-27,Serbia,1.706,4,1
@@ -12570,12 +12569,12 @@ day,country,share,reports,reports_day
 2026-11-19,Serbia,1.608,5,0
 2026-11-20,Serbia,0.956,3,0
 2026-11-21,Serbia,0.641,2,0
-2026-11-22,Serbia,1.277,4,2
-2026-11-23,Serbia,1.635,5,2
-2026-11-24,Serbia,1.737,5,1
-2026-11-25,Serbia,1.68,5,0
-2026-11-26,Serbia,2.35,7,2
-2026-11-27,Serbia,2.591,8,1
+2026-11-22,Serbia,1.276,4,2
+2026-11-23,Serbia,1.633,5,2
+2026-11-24,Serbia,1.736,5,1
+2026-11-25,Serbia,1.678,5,0
+2026-11-26,Serbia,2.348,7,2
+2026-11-27,Serbia,2.589,8,1
 2026-11-28,Serbia,2.895,9,1
 2026-11-29,Serbia,2.282,7,0
 2026-11-30,Serbia,1.649,5,0
@@ -12594,12 +12593,12 @@ day,country,share,reports,reports_day
 2026-12-13,Serbia,0.997,5,0
 2026-12-14,Serbia,0.859,5,0
 2026-12-15,Serbia,0.815,5,1
-2026-12-16,Serbia,1.102,7,2
+2026-12-16,Serbia,1.101,7,2
 2026-12-17,Serbia,0.915,6,0
 2026-12-18,Serbia,0.605,4,0
-2026-12-19,Serbia,0.558,3,0
+2026-12-19,Serbia,0.557,3,0
 2026-12-20,Serbia,0.645,3,0
-2026-06-24,Romania,0.0,0,0
+2026-12-21,Serbia,1.151,5,2
 2026-06-25,Romania,0.0,0,0
 2026-06-26,Romania,0.0,0,0
 2026-06-27,Romania,0.0,0,0
@@ -12777,9 +12776,9 @@ day,country,share,reports,reports_day
 2026-12-16,Romania,0.135,1,0
 2026-12-17,Romania,0.136,1,0
 2026-12-18,Romania,0.137,1,0
-2026-12-19,Romania,0.126,1,0
+2026-12-19,Romania,0.125,1,0
 2026-12-20,Romania,0.122,1,0
-2026-06-24,Philippines,0.327,2,0
+2026-12-21,Romania,0.0,0,0
 2026-06-25,Philippines,0.319,2,0
 2026-06-26,Philippines,0.317,2,0
 2026-06-27,Philippines,0.469,3,1
@@ -12959,7 +12958,7 @@ day,country,share,reports,reports_day
 2026-12-18,Philippines,0.141,1,0
 2026-12-19,Philippines,0.142,1,0
 2026-12-20,Philippines,0.0,0,0
-2026-06-24,Russia,0.073,3,0
+2026-12-21,Philippines,0.0,0,0
 2026-06-25,Russia,0.128,5,2
 2026-06-26,Russia,0.077,3,0
 2026-06-27,Russia,0.077,3,0
@@ -13139,7 +13138,7 @@ day,country,share,reports,reports_day
 2026-12-18,Russia,0.142,8,1
 2026-12-19,Russia,0.108,6,0
 2026-12-20,Russia,0.109,6,2
-2026-06-24,South Africa,0.905,8,3
+2026-12-21,Russia,0.094,5,0
 2026-06-25,South Africa,0.862,8,0
 2026-06-26,South Africa,0.425,4,0
 2026-06-27,South Africa,0.429,4,0
@@ -13313,13 +13312,13 @@ day,country,share,reports,reports_day
 2026-12-12,South Africa,0.224,2,0
 2026-12-13,South Africa,0.225,2,0
 2026-12-14,South Africa,0.232,2,0
-2026-12-15,South Africa,0.242,2,0
+2026-12-15,South Africa,0.241,2,0
 2026-12-16,South Africa,0.264,2,0
 2026-12-17,South Africa,0.0,0,0
 2026-12-18,South Africa,0.0,0,0
 2026-12-19,South Africa,0.0,0,0
 2026-12-20,South Africa,0.0,0,0
-2026-06-24,Senegal,1.284,1,0
+2026-12-21,South Africa,0.0,0,0
 2026-06-25,Senegal,0.0,0,0
 2026-06-26,Senegal,0.0,0,0
 2026-06-27,Senegal,0.0,0,0
@@ -13499,7 +13498,7 @@ day,country,share,reports,reports_day
 2026-12-18,Senegal,0.0,0,0
 2026-12-19,Senegal,0.785,1,1
 2026-12-20,Senegal,1.649,2,1
-2026-06-24,Singapore,0.554,1,1
+2026-12-21,Senegal,1.685,2,0
 2026-06-25,Singapore,0.563,1,0
 2026-06-26,Singapore,0.578,1,0
 2026-06-27,Singapore,0.566,1,0
@@ -13649,13 +13648,13 @@ day,country,share,reports,reports_day
 2026-11-18,Singapore,0.0,0,0
 2026-11-19,Singapore,0.0,0,0
 2026-11-20,Singapore,0.0,0,0
-2026-11-21,Singapore,0.224,1,1
+2026-11-21,Singapore,0.223,1,1
 2026-11-22,Singapore,0.238,1,0
-2026-11-23,Singapore,0.251,1,0
-2026-11-24,Singapore,0.269,1,0
-2026-11-25,Singapore,0.284,1,0
-2026-11-26,Singapore,0.287,1,0
-2026-11-27,Singapore,0.293,1,0
+2026-11-23,Singapore,0.25,1,0
+2026-11-24,Singapore,0.268,1,0
+2026-11-25,Singapore,0.283,1,0
+2026-11-26,Singapore,0.286,1,0
+2026-11-27,Singapore,0.292,1,0
 2026-11-28,Singapore,0.614,2,2
 2026-11-29,Singapore,0.633,2,0
 2026-11-30,Singapore,0.676,2,0
@@ -13679,7 +13678,7 @@ day,country,share,reports,reports_day
 2026-12-18,Singapore,0.0,0,0
 2026-12-19,Singapore,0.0,0,0
 2026-12-20,Singapore,0.0,0,0
-2026-06-24,Spain,0.06,1,1
+2026-12-21,Singapore,0.0,0,0
 2026-06-25,Spain,0.06,1,0
 2026-06-26,Spain,0.059,1,0
 2026-06-27,Spain,0.059,1,0
@@ -13859,7 +13858,7 @@ day,country,share,reports,reports_day
 2026-12-18,Spain,0.184,3,0
 2026-12-19,Spain,0.196,3,0
 2026-12-20,Spain,0.2,3,0
-2026-06-24,Sudan,0.0,0,0
+2026-12-21,Spain,0.203,3,0
 2026-06-25,Sudan,0.0,0,0
 2026-06-26,Sudan,0.0,0,0
 2026-06-27,Sudan,0.0,0,0
@@ -14032,14 +14031,14 @@ day,country,share,reports,reports_day
 2026-12-11,Sudan,0.744,2,0
 2026-12-12,Sudan,0.754,2,0
 2026-12-13,Sudan,0.757,2,0
-2026-12-14,Sudan,0.768,2,0
-2026-12-15,Sudan,0.743,2,0
+2026-12-14,Sudan,0.767,2,0
+2026-12-15,Sudan,0.742,2,0
 2026-12-16,Sudan,0.0,0,0
 2026-12-17,Sudan,0.0,0,0
 2026-12-18,Sudan,0.0,0,0
 2026-12-19,Sudan,0.0,0,0
 2026-12-20,Sudan,0.0,0,0
-2026-06-24,Sweden,0.314,3,1
+2026-12-21,Sudan,0.0,0,0
 2026-06-25,Sweden,0.32,3,0
 2026-06-26,Sweden,0.322,3,0
 2026-06-27,Sweden,0.321,3,0
@@ -14212,14 +14211,14 @@ day,country,share,reports,reports_day
 2026-12-11,Sweden,0.3,3,1
 2026-12-12,Sweden,0.305,3,0
 2026-12-13,Sweden,0.308,3,0
-2026-12-14,Sweden,0.508,5,2
+2026-12-14,Sweden,0.507,5,2
 2026-12-15,Sweden,0.594,6,1
-2026-12-16,Sweden,0.492,5,1
+2026-12-16,Sweden,0.491,5,1
 2026-12-17,Sweden,0.488,5,0
 2026-12-18,Sweden,0.386,4,0
 2026-12-19,Sweden,0.384,4,0
 2026-12-20,Sweden,0.383,4,0
-2026-06-24,Syria,0.0,0,0
+2026-12-21,Sweden,0.194,2,0
 2026-06-25,Syria,0.0,0,0
 2026-06-26,Syria,0.0,0,0
 2026-06-27,Syria,0.0,0,0
@@ -14399,7 +14398,7 @@ day,country,share,reports,reports_day
 2026-12-18,Syria,0.0,0,0
 2026-12-19,Syria,0.0,0,0
 2026-12-20,Syria,0.0,0,0
-2026-06-24,Switzerland,0.0,0,0
+2026-12-21,Syria,0.0,0,0
 2026-06-25,Switzerland,0.0,0,0
 2026-06-26,Switzerland,0.0,0,0
 2026-06-27,Switzerland,0.0,0,0
@@ -14549,13 +14548,13 @@ day,country,share,reports,reports_day
 2026-11-18,Switzerland,0.0,0,0
 2026-11-19,Switzerland,0.0,0,0
 2026-11-20,Switzerland,0.53,2,2
-2026-11-21,Switzerland,0.75,3,1
-2026-11-22,Switzerland,0.75,3,0
-2026-11-23,Switzerland,0.758,3,0
-2026-11-24,Switzerland,0.962,4,1
-2026-11-25,Switzerland,0.861,4,0
-2026-11-26,Switzerland,0.883,4,0
-2026-11-27,Switzerland,0.452,2,0
+2026-11-21,Switzerland,0.749,3,1
+2026-11-22,Switzerland,0.749,3,0
+2026-11-23,Switzerland,0.757,3,0
+2026-11-24,Switzerland,0.961,4,1
+2026-11-25,Switzerland,0.86,4,0
+2026-11-26,Switzerland,0.882,4,0
+2026-11-27,Switzerland,0.451,2,0
 2026-11-28,Switzerland,0.231,1,0
 2026-11-29,Switzerland,0.218,1,0
 2026-11-30,Switzerland,0.208,1,0
@@ -14572,14 +14571,14 @@ day,country,share,reports,reports_day
 2026-12-11,Switzerland,0.246,1,0
 2026-12-12,Switzerland,0.251,1,0
 2026-12-13,Switzerland,0.253,1,0
-2026-12-14,Switzerland,0.523,2,1
+2026-12-14,Switzerland,0.522,2,1
 2026-12-15,Switzerland,0.521,2,0
 2026-12-16,Switzerland,0.526,2,0
 2026-12-17,Switzerland,0.271,1,0
 2026-12-18,Switzerland,0.535,2,1
-2026-12-19,Switzerland,0.533,2,0
+2026-12-19,Switzerland,0.532,2,0
 2026-12-20,Switzerland,0.535,2,0
-2026-06-24,Thailand,0.0,0,0
+2026-12-21,Switzerland,0.279,1,0
 2026-06-25,Thailand,0.0,0,0
 2026-06-26,Thailand,0.0,0,0
 2026-06-27,Thailand,0.0,0,0
@@ -14732,9 +14731,9 @@ day,country,share,reports,reports_day
 2026-11-21,Thailand,0.835,3,0
 2026-11-22,Thailand,0.841,3,0
 2026-11-23,Thailand,0.913,3,1
-2026-11-24,Thailand,1.394,4,1
-2026-11-25,Thailand,1.47,4,0
-2026-11-26,Thailand,1.44,4,0
+2026-11-24,Thailand,1.393,4,1
+2026-11-25,Thailand,1.469,4,0
+2026-11-26,Thailand,1.439,4,0
 2026-11-27,Thailand,0.689,2,0
 2026-11-28,Thailand,0.68,2,0
 2026-11-29,Thailand,0.688,2,0
@@ -14759,7 +14758,7 @@ day,country,share,reports,reports_day
 2026-12-18,Thailand,0.0,0,0
 2026-12-19,Thailand,0.0,0,0
 2026-12-20,Thailand,0.0,0,0
-2026-06-24,Tunisia,0.0,0,0
+2026-12-21,Thailand,0.0,0,0
 2026-06-25,Tunisia,0.0,0,0
 2026-06-26,Tunisia,0.0,0,0
 2026-06-27,Tunisia,0.0,0,0
@@ -14939,7 +14938,7 @@ day,country,share,reports,reports_day
 2026-12-18,Tunisia,0.0,0,0
 2026-12-19,Tunisia,0.0,0,0
 2026-12-20,Tunisia,0.0,0,0
-2026-06-24,Turkey,0.086,1,0
+2026-12-21,Tunisia,0.0,0,0
 2026-06-25,Turkey,0.0,0,0
 2026-06-26,Turkey,0.081,1,1
 2026-06-27,Turkey,0.081,1,0
@@ -15092,10 +15091,10 @@ day,country,share,reports,reports_day
 2026-11-21,Turkey,0.068,1,0
 2026-11-22,Turkey,0.068,1,0
 2026-11-23,Turkey,0.135,2,2
-2026-11-24,Turkey,0.206,3,1
+2026-11-24,Turkey,0.205,3,1
 2026-11-25,Turkey,0.267,4,1
-2026-11-26,Turkey,0.262,4,0
-2026-11-27,Turkey,0.257,4,0
+2026-11-26,Turkey,0.261,4,0
+2026-11-27,Turkey,0.256,4,0
 2026-11-28,Turkey,0.252,4,0
 2026-11-29,Turkey,0.257,4,0
 2026-11-30,Turkey,0.133,2,0
@@ -15112,14 +15111,14 @@ day,country,share,reports,reports_day
 2026-12-11,Turkey,0.238,3,1
 2026-12-12,Turkey,0.233,3,0
 2026-12-13,Turkey,0.232,3,0
-2026-12-14,Turkey,0.387,5,2
+2026-12-14,Turkey,0.386,5,2
 2026-12-15,Turkey,0.366,5,0
 2026-12-16,Turkey,0.283,4,1
 2026-12-17,Turkey,0.28,4,0
 2026-12-18,Turkey,0.207,3,0
 2026-12-19,Turkey,0.209,3,0
 2026-12-20,Turkey,0.21,3,0
-2026-06-24,Taiwan,0.0,0,0
+2026-12-21,Turkey,0.071,1,0
 2026-06-25,Taiwan,0.0,0,0
 2026-06-26,Taiwan,0.0,0,0
 2026-06-27,Taiwan,0.0,0,0
@@ -15292,14 +15291,14 @@ day,country,share,reports,reports_day
 2026-12-11,Taiwan,0.0,0,0
 2026-12-12,Taiwan,0.0,0,0
 2026-12-13,Taiwan,0.0,0,0
-2026-12-14,Taiwan,0.436,1,1
-2026-12-15,Taiwan,0.438,1,0
-2026-12-16,Taiwan,0.393,1,0
-2026-12-17,Taiwan,0.406,1,0
-2026-12-18,Taiwan,0.37,1,0
-2026-12-19,Taiwan,0.352,1,0
-2026-12-20,Taiwan,0.357,1,0
-2026-06-24,Uganda,0.0,0,0
+2026-12-14,Taiwan,0.435,1,1
+2026-12-15,Taiwan,0.437,1,0
+2026-12-16,Taiwan,0.392,1,0
+2026-12-17,Taiwan,0.405,1,0
+2026-12-18,Taiwan,0.369,1,0
+2026-12-19,Taiwan,0.351,1,0
+2026-12-20,Taiwan,0.352,1,0
+2026-12-21,Taiwan,0.0,0,0
 2026-06-25,Uganda,0.0,0,0
 2026-06-26,Uganda,0.0,0,0
 2026-06-27,Uganda,0.0,0,0
@@ -15479,7 +15478,7 @@ day,country,share,reports,reports_day
 2026-12-18,Uganda,0.0,0,0
 2026-12-19,Uganda,0.0,0,0
 2026-12-20,Uganda,0.0,0,0
-2026-06-24,United Kingdom,0.042,2,0
+2026-12-21,Uganda,0.0,0,0
 2026-06-25,United Kingdom,0.063,3,1
 2026-06-26,United Kingdom,0.064,3,1
 2026-06-27,United Kingdom,0.064,3,0
@@ -15630,9 +15629,9 @@ day,country,share,reports,reports_day
 2026-11-19,United Kingdom,0.128,6,1
 2026-11-20,United Kingdom,0.374,18,12
 2026-11-21,United Kingdom,0.395,19,2
-2026-11-22,United Kingdom,0.396,19,1
+2026-11-22,United Kingdom,0.395,19,1
 2026-11-23,United Kingdom,0.379,18,0
-2026-11-24,United Kingdom,0.381,18,0
+2026-11-24,United Kingdom,0.38,18,0
 2026-11-25,United Kingdom,0.406,19,3
 2026-11-26,United Kingdom,0.413,19,1
 2026-11-27,United Kingdom,0.16,7,0
@@ -15654,12 +15653,12 @@ day,country,share,reports,reports_day
 2026-12-13,United Kingdom,0.261,12,0
 2026-12-14,United Kingdom,0.284,13,1
 2026-12-15,United Kingdom,0.2,9,0
-2026-12-16,United Kingdom,0.16,7,1
+2026-12-16,United Kingdom,0.159,7,1
 2026-12-17,United Kingdom,0.113,5,0
 2026-12-18,United Kingdom,0.068,3,0
 2026-12-19,United Kingdom,0.068,3,1
 2026-12-20,United Kingdom,0.091,4,1
-2026-06-24,Ukraine,0.0,0,0
+2026-12-21,United Kingdom,0.071,3,0
 2026-06-25,Ukraine,0.0,0,0
 2026-06-26,Ukraine,0.0,0,0
 2026-06-27,Ukraine,0.029,1,1
@@ -15832,14 +15831,14 @@ day,country,share,reports,reports_day
 2026-12-11,Ukraine,0.136,6,0
 2026-12-12,Ukraine,0.2,9,3
 2026-12-13,Ukraine,0.244,11,2
-2026-12-14,Ukraine,0.248,11,1
+2026-12-14,Ukraine,0.247,11,1
 2026-12-15,Ukraine,0.247,11,0
 2026-12-16,Ukraine,0.234,11,1
 2026-12-17,Ukraine,0.146,7,0
 2026-12-18,Ukraine,0.148,7,0
 2026-12-19,Ukraine,0.109,5,1
 2026-12-20,Ukraine,0.066,3,0
-2026-06-24,United States,0.169,36,12
+2026-12-21,Ukraine,0.045,2,0
 2026-06-25,United States,0.159,34,4
 2026-06-26,United States,0.153,33,2
 2026-06-27,United States,0.16,35,6
@@ -15989,7 +15988,7 @@ day,country,share,reports,reports_day
 2026-11-18,United States,0.315,75,10
 2026-11-19,United States,0.312,75,9
 2026-11-20,United States,0.368,89,20
-2026-11-21,United States,0.383,92,7
+2026-11-21,United States,0.382,92,7
 2026-11-22,United States,0.375,90,4
 2026-11-23,United States,0.306,73,7
 2026-11-24,United States,0.276,65,8
@@ -16017,9 +16016,9 @@ day,country,share,reports,reports_day
 2026-12-16,United States,0.152,36,6
 2026-12-17,United States,0.167,40,13
 2026-12-18,United States,0.182,44,8
-2026-12-19,United States,0.199,48,4
+2026-12-19,United States,0.198,48,4
 2026-12-20,United States,0.213,51,3
-2026-06-24,Venezuela,1.713,9,1
+2026-12-21,United States,0.179,42,2
 2026-06-25,Venezuela,0.799,7,0
 2026-06-26,Venezuela,0.596,7,0
 2026-06-27,Venezuela,0.361,5,0
@@ -16199,7 +16198,7 @@ day,country,share,reports,reports_day
 2026-12-18,Venezuela,0.0,0,0
 2026-12-19,Venezuela,0.0,0,0
 2026-12-20,Venezuela,0.0,0,0
-2026-06-24,Vietnam,0.0,0,0
+2026-12-21,Venezuela,0.0,0,0
 2026-06-25,Vietnam,0.0,0,0
 2026-06-26,Vietnam,0.0,0,0
 2026-06-27,Vietnam,0.0,0,0
@@ -16379,7 +16378,7 @@ day,country,share,reports,reports_day
 2026-12-18,Vietnam,0.271,1,0
 2026-12-19,Vietnam,0.273,1,0
 2026-12-20,Vietnam,0.296,1,0
-2026-06-24,West Bank,0.0,0,0
+2026-12-21,Vietnam,0.0,0,0
 2026-06-25,West Bank,0.0,0,0
 2026-06-26,West Bank,0.0,0,0
 2026-06-27,West Bank,0.0,0,0
@@ -16559,7 +16558,7 @@ day,country,share,reports,reports_day
 2026-12-18,West Bank,0.89,3,3
 2026-12-19,West Bank,0.865,3,0
 2026-12-20,West Bank,0.869,3,0
-2026-06-24,Zimbabwe,1.802,3,0
+2026-12-21,West Bank,0.874,3,0
 2026-06-25,Zimbabwe,1.824,3,0
 2026-06-26,Zimbabwe,1.874,3,0
 2026-06-27,Zimbabwe,1.763,3,0
@@ -16739,3 +16738,4 @@ day,country,share,reports,reports_day
 2026-12-18,Zimbabwe,0.0,0,0
 2026-12-19,Zimbabwe,0.0,0,0
 2026-12-20,Zimbabwe,0.0,0,0
+2026-12-21,Zimbabwe,0.0,0,0
