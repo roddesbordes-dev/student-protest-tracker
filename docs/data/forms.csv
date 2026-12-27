@@ -1,12 +1,12 @@
 country,form,reports,share
-Albania,Level: Not stated,37,100.0
-Albania,Demonstration,36,97.3
-Albania,Actor: Students or pupils,36,97.3
-Albania,Target: Government,12,32.4
-Albania,Violent protest,1,2.7
-Albania,Target: Labour,1,2.7
-Albania,Target: Police,1,2.7
-Albania,Actor: School,1,2.7
+Albania,Level: Not stated,30,100.0
+Albania,Demonstration,29,96.7
+Albania,Actor: Students or pupils,29,96.7
+Albania,Target: Government,9,30.0
+Albania,Violent protest,1,3.3
+Albania,Target: Labour,1,3.3
+Albania,Target: Police,1,3.3
+Albania,Actor: School,1,3.3
 Algeria,Level: Not stated,3,100.0
 Algeria,Demonstration,2,66.7
 Algeria,Actor: School,2,66.7
@@ -32,21 +32,21 @@ Azerbaijan,Demonstration,1,100.0
 Azerbaijan,Target: Government,1,100.0
 Azerbaijan,Actor: Students or pupils,1,100.0
 Azerbaijan,Level: Higher education,1,100.0
-Bangladesh,Demonstration,10,90.9
-Bangladesh,Level: Not stated,10,90.9
-Bangladesh,Actor: Students or pupils,9,81.8
-Bangladesh,Target: Government,3,27.3
-Bangladesh,Actor: University or campus,2,18.2
-Bangladesh,Violent protest,1,9.1
-Bangladesh,Target: Courts,1,9.1
-Bangladesh,Target: Police,1,9.1
-Bangladesh,Level: Higher education,1,9.1
-Belgium,Actor: Students or pupils,6,100.0
-Belgium,Level: Not stated,6,100.0
-Belgium,Demonstration,5,83.3
-Belgium,Target: Government,4,66.7
-Belgium,Strike or boycott,1,16.7
-Belgium,Target: Police,1,16.7
+Bangladesh,Demonstration,11,91.7
+Bangladesh,Level: Not stated,11,91.7
+Bangladesh,Actor: Students or pupils,9,75.0
+Bangladesh,Target: Government,4,33.3
+Bangladesh,Actor: University or campus,3,25.0
+Bangladesh,Violent protest,1,8.3
+Bangladesh,Target: Courts,1,8.3
+Bangladesh,Target: Police,1,8.3
+Bangladesh,Level: Higher education,1,8.3
+Belgium,Actor: Students or pupils,5,100.0
+Belgium,Level: Not stated,5,100.0
+Belgium,Demonstration,4,80.0
+Belgium,Target: Government,3,60.0
+Belgium,Strike or boycott,1,20.0
+Belgium,Target: Police,1,20.0
 Brazil,Demonstration,9,100.0
 Brazil,Level: Not stated,8,88.9
 Brazil,Actor: Students or pupils,6,66.7
@@ -54,12 +54,12 @@ Brazil,Target: Government,2,22.2
 Brazil,Actor: University or campus,2,22.2
 Brazil,Actor: School,1,11.1
 Brazil,Level: Higher education,1,11.1
-Canada,Demonstration,13,100.0
-Canada,Level: Not stated,13,100.0
-Canada,Actor: Students or pupils,10,76.9
-Canada,Actor: School,3,23.1
-Canada,Target: Government,2,15.4
-Canada,Target: Schools and universities,1,7.7
+Canada,Demonstration,12,100.0
+Canada,Level: Not stated,12,100.0
+Canada,Actor: Students or pupils,9,75.0
+Canada,Actor: School,3,25.0
+Canada,Target: Government,2,16.7
+Canada,Target: Schools and universities,1,8.3
 Chile,Demonstration,1,100.0
 Chile,Actor: Students or pupils,1,100.0
 Chile,Level: Not stated,1,100.0
@@ -69,10 +69,10 @@ China,Actor: Students or pupils,8,72.7
 China,Actor: University or campus,2,18.2
 China,Target: Government,1,9.1
 China,Actor: School,1,9.1
-Croatia,Demonstration,6,100.0
-Croatia,Level: Not stated,6,100.0
-Croatia,Actor: Students or pupils,4,66.7
-Croatia,Actor: School,2,33.3
+Croatia,Demonstration,5,100.0
+Croatia,Level: Not stated,5,100.0
+Croatia,Actor: Students or pupils,4,80.0
+Croatia,Actor: School,1,20.0
 Cuba,Demonstration,1,100.0
 Cuba,Actor: School,1,100.0
 Cuba,Level: Not stated,1,100.0
@@ -86,18 +86,17 @@ Denmark,Blockade or occupation,1,50.0
 Denmark,Demonstration,1,50.0
 Denmark,Actor: School,1,50.0
 Denmark,Actor: University or campus,1,50.0
-Egypt,Actor: Students or pupils,3,100.0
-Egypt,Level: Not stated,3,100.0
-Egypt,Demonstration,2,66.7
-Egypt,Strike or boycott,1,33.3
-France,Level: Not stated,53,96.4
-France,Demonstration,49,89.1
-France,Actor: Students or pupils,34,61.8
-France,Actor: School,18,32.7
-France,Target: Police,4,7.3
-France,Violent protest,3,5.5
-France,Target: Schools and universities,3,5.5
-France,Actor: University or campus,3,5.5
+Egypt,Demonstration,2,100.0
+Egypt,Actor: Students or pupils,2,100.0
+Egypt,Level: Not stated,2,100.0
+France,Level: Not stated,54,96.4
+France,Demonstration,50,89.3
+France,Actor: Students or pupils,35,62.5
+France,Actor: School,18,32.1
+France,Target: Police,4,7.1
+France,Violent protest,3,5.4
+France,Target: Schools and universities,3,5.4
+France,Actor: University or campus,3,5.4
 France,Strike or boycott,2,3.6
 France,Level: Secondary,2,3.6
 France,Blockade or occupation,1,1.8
@@ -128,26 +127,25 @@ Greece,Target: Labour,1,5.6
 Hungary,Demonstration,2,100.0
 Hungary,Actor: School,2,100.0
 Hungary,Level: Not stated,2,100.0
-India,Demonstration,105,92.1
-India,Level: Not stated,98,86.0
-India,Actor: Students or pupils,86,75.4
-India,Target: Government,21,18.4
-India,Actor: University or campus,16,14.0
-India,Level: Higher education,16,14.0
-India,Actor: School,12,10.5
-India,Target: Schools and universities,8,7.0
-India,Strike or boycott,5,4.4
-India,Target: Police,5,4.4
-India,Hunger strike,4,3.5
-India,Target: Civilians,2,1.8
-India,Target: Parliament,2,1.8
-India,Target: Labour,1,0.9
+India,Demonstration,97,91.5
+India,Level: Not stated,90,84.9
+India,Actor: Students or pupils,78,73.6
+India,Target: Government,20,18.9
+India,Actor: University or campus,16,15.1
+India,Level: Higher education,16,15.1
+India,Actor: School,12,11.3
+India,Target: Schools and universities,8,7.5
+India,Hunger strike,5,4.7
+India,Target: Police,5,4.7
+India,Strike or boycott,4,3.8
+India,Target: Parliament,3,2.8
+India,Target: Civilians,2,1.9
 India,Target: Opposition,1,0.9
-Indonesia,Demonstration,16,100.0
-Indonesia,Actor: Students or pupils,16,100.0
-Indonesia,Level: Not stated,16,100.0
-Indonesia,Target: Government,1,6.2
-Indonesia,Target: Opposition,1,6.2
+Indonesia,Demonstration,15,100.0
+Indonesia,Actor: Students or pupils,15,100.0
+Indonesia,Level: Not stated,15,100.0
+Indonesia,Target: Government,1,6.7
+Indonesia,Target: Opposition,1,6.7
 Iran,Demonstration,19,100.0
 Iran,Actor: Students or pupils,18,94.7
 Iran,Level: Higher education,12,63.2
@@ -167,31 +165,31 @@ Ireland,Demonstration,2,100.0
 Ireland,Level: Not stated,2,100.0
 Ireland,Actor: School,1,50.0
 Ireland,Actor: Students or pupils,1,50.0
-Israel,Demonstration,38,92.7
-Israel,Level: Not stated,33,80.5
-Israel,Actor: Students or pupils,24,58.5
-Israel,Actor: University or campus,13,31.7
-Israel,Level: Higher education,8,19.5
-Israel,Actor: School,4,9.8
-Israel,Target: Police,3,7.3
-Israel,Target: Schools and universities,2,4.9
+Israel,Demonstration,39,92.9
+Israel,Level: Not stated,34,81.0
+Israel,Actor: Students or pupils,25,59.5
+Israel,Actor: University or campus,13,31.0
+Israel,Level: Higher education,8,19.0
+Israel,Actor: School,4,9.5
+Israel,Target: Police,3,7.1
+Israel,Target: Schools and universities,3,7.1
 Israel,Blockade or occupation,1,2.4
 Israel,Strike or boycott,1,2.4
 Israel,Violent protest,1,2.4
 Israel,Target: Opposition,1,2.4
-Italy,Demonstration,36,90.0
-Italy,Actor: Students or pupils,28,70.0
-Italy,Level: Not stated,28,70.0
-Italy,Level: Secondary,11,27.5
-Italy,Actor: School,10,25.0
-Italy,Target: Schools and universities,4,10.0
-Italy,Strike or boycott,3,7.5
-Italy,Target: Government,3,7.5
-Italy,Target: Labour,2,5.0
-Italy,Actor: University or campus,2,5.0
-Italy,Violent protest,1,2.5
-Italy,Target: Military,1,2.5
-Italy,Level: Higher education,1,2.5
+Italy,Demonstration,35,89.7
+Italy,Actor: Students or pupils,28,71.8
+Italy,Level: Not stated,27,69.2
+Italy,Level: Secondary,11,28.2
+Italy,Actor: School,9,23.1
+Italy,Target: Schools and universities,4,10.3
+Italy,Strike or boycott,3,7.7
+Italy,Target: Government,3,7.7
+Italy,Target: Labour,2,5.1
+Italy,Actor: University or campus,2,5.1
+Italy,Violent protest,1,2.6
+Italy,Target: Military,1,2.6
+Italy,Level: Higher education,1,2.6
 Japan,Demonstration,3,100.0
 Japan,Actor: University or campus,3,100.0
 Japan,Level: Not stated,3,100.0
@@ -229,12 +227,12 @@ New Zealand,Demonstration,1,50.0
 New Zealand,Strike or boycott,1,50.0
 New Zealand,Actor: School,1,50.0
 New Zealand,Actor: University or campus,1,50.0
-Nigeria,Demonstration,10,100.0
-Nigeria,Level: Not stated,10,100.0
-Nigeria,Actor: Students or pupils,8,80.0
-Nigeria,Target: Courts,1,10.0
-Nigeria,Actor: School,1,10.0
-Nigeria,Actor: University or campus,1,10.0
+Nigeria,Demonstration,11,100.0
+Nigeria,Level: Not stated,11,100.0
+Nigeria,Actor: Students or pupils,9,81.8
+Nigeria,Target: Courts,1,9.1
+Nigeria,Actor: School,1,9.1
+Nigeria,Actor: University or campus,1,9.1
 North Macedonia,Demonstration,1,100.0
 North Macedonia,Actor: Students or pupils,1,100.0
 North Macedonia,Level: Not stated,1,100.0
@@ -257,22 +255,21 @@ Poland,Demonstration,2,100.0
 Poland,Actor: Students or pupils,2,100.0
 Poland,Level: Not stated,2,100.0
 Poland,Target: Courts,1,50.0
-Portugal,Demonstration,2,100.0
-Portugal,Actor: Students or pupils,2,100.0
-Portugal,Level: Not stated,2,100.0
+Portugal,Demonstration,1,100.0
+Portugal,Actor: Students or pupils,1,100.0
+Portugal,Level: Not stated,1,100.0
 Romania,Demonstration,3,100.0
 Romania,Actor: School,2,66.7
 Romania,Level: Not stated,2,66.7
 Romania,Actor: Students or pupils,1,33.3
 Romania,Level: Higher education,1,33.3
-Russia,Demonstration,17,100.0
-Russia,Level: Not stated,17,100.0
-Russia,Actor: Students or pupils,15,88.2
-Russia,Target: Government,5,29.4
-Russia,Target: Police,2,11.8
-Russia,Target: Military,1,5.9
-Russia,Actor: School,1,5.9
-Russia,Actor: University or campus,1,5.9
+Russia,Demonstration,18,100.0
+Russia,Level: Not stated,18,100.0
+Russia,Actor: Students or pupils,16,88.9
+Russia,Target: Government,5,27.8
+Russia,Target: Police,2,11.1
+Russia,Actor: School,1,5.6
+Russia,Actor: University or campus,1,5.6
 Senegal,Demonstration,3,100.0
 Senegal,Actor: Students or pupils,2,66.7
 Senegal,Level: Not stated,2,66.7
@@ -285,31 +282,25 @@ Serbia,Demonstration,14,70.0
 Serbia,Target: Government,4,20.0
 Serbia,Blockade or occupation,3,15.0
 Serbia,Strike or boycott,3,15.0
-Serbia,Target: Schools and universities,1,5.0
 Serbia,Actor: University or campus,1,5.0
-Singapore,Demonstration,2,100.0
-Singapore,Actor: Students or pupils,2,100.0
-Singapore,Level: Not stated,2,100.0
-Slovakia,Demonstration,1,100.0
-Slovakia,Actor: Students or pupils,1,100.0
-Slovakia,Level: Not stated,1,100.0
 South Africa,Level: Not stated,5,100.0
 South Africa,Demonstration,4,80.0
 South Africa,Actor: Students or pupils,4,80.0
 South Africa,Strike or boycott,1,20.0
 South Africa,Target: Schools and universities,1,20.0
 South Africa,Actor: School,1,20.0
-South Korea,Demonstration,55,98.2
-South Korea,Level: Not stated,45,80.4
-South Korea,Actor: Students or pupils,38,67.9
-South Korea,Actor: University or campus,18,32.1
-South Korea,Level: Higher education,11,19.6
-South Korea,Target: Courts,10,17.9
-South Korea,Target: Government,10,17.9
-South Korea,Target: Parliament,5,8.9
-South Korea,Target: Schools and universities,4,7.1
-South Korea,Strike or boycott,1,1.8
-South Korea,Target: Business,1,1.8
+South Korea,Demonstration,58,98.3
+South Korea,Level: Not stated,48,81.4
+South Korea,Actor: Students or pupils,38,64.4
+South Korea,Actor: University or campus,20,33.9
+South Korea,Target: Courts,11,18.6
+South Korea,Level: Higher education,11,18.6
+South Korea,Target: Government,10,16.9
+South Korea,Target: Parliament,6,10.2
+South Korea,Target: Schools and universities,4,6.8
+South Korea,Strike or boycott,1,1.7
+South Korea,Target: Business,1,1.7
+South Korea,Actor: School,1,1.7
 Spain,Demonstration,7,100.0
 Spain,Actor: Students or pupils,7,100.0
 Spain,Level: Not stated,6,85.7
@@ -369,22 +360,22 @@ United Kingdom,Target: Government,1,2.8
 United Kingdom,Target: Military,1,2.8
 United Kingdom,Target: Police,1,2.8
 United Kingdom,Level: Secondary,1,2.8
-United States,Demonstration,152,92.1
-United States,Level: Not stated,140,84.8
-United States,Actor: Students or pupils,111,67.3
-United States,Actor: School,42,25.5
-United States,Level: Higher education,18,10.9
-United States,Actor: University or campus,12,7.3
-United States,Strike or boycott,9,5.5
+United States,Demonstration,155,92.8
+United States,Level: Not stated,142,85.0
+United States,Actor: Students or pupils,113,67.7
+United States,Actor: School,42,25.1
+United States,Level: Higher education,18,10.8
+United States,Actor: University or campus,12,7.2
+United States,Strike or boycott,8,4.8
+United States,Target: Schools and universities,8,4.8
 United States,Level: Secondary,7,4.2
 United States,Target: Civilians,6,3.6
-United States,Target: Schools and universities,6,3.6
 United States,Violent protest,3,1.8
-United States,Target: Business,2,1.2
 United States,Target: Courts,2,1.2
 United States,Target: Government,2,1.2
 United States,Target: Labour,2,1.2
 United States,Blockade or occupation,1,0.6
+United States,Target: Business,1,0.6
 Vietnam,Demonstration,2,100.0
 Vietnam,Level: Higher education,2,100.0
 Vietnam,Target: Opposition,1,50.0
@@ -394,3 +385,6 @@ West Bank,Demonstration,3,100.0
 West Bank,Actor: Students or pupils,3,100.0
 West Bank,Level: Not stated,3,100.0
 West Bank,Target: Schools and universities,1,33.3
+Zimbabwe,Demonstration,1,100.0
+Zimbabwe,Actor: School,1,100.0
+Zimbabwe,Level: Not stated,1,100.0
